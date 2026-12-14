@@ -1,0 +1,5 @@
+:root {
+  /* Steam Browser exports all system colors. Desktop popups need the theme script. */
+  --twb-windows-accent: var(--SystemAccentColorOriginalAccent, var(--SystemAccentColor, #1a9fff));
+  --twb-accent-override: var(--twb-windows-accent);
+}

@@ -1,0 +1,352 @@
+@media (forced-colors: none) and (prefers-reduced-transparency: no-preference) {
+  /* The acrylic handshake changes only the native window underneath these layers. */
+  html:is(.ModalDialogPopup, [data-twb-utility-window], :has(> body.ModalDialogBody)):has(:is(
+    ._31Kkeb6BIUOVu8QL-dgtY- ._2JQwVCR2d_haTggP2MFPQ4,
+    ._2TAQYpbxatDYN3Ex76KX5u, .q5OA-x6LcVkvtLCGp-8JC, .FFIKUQ7BGKw6vO1voazlr, ._3v2Gg_GCpLHpHQDLFQ7cvI.hYVp3sXyS0uYfJnzVoK-m,
+    ._5FicoanuNlrOvwQ3dkOVm, ._3few7361SOf4k_YuKCmM62,
+    ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL),
+    ._21_rrXIoZ7yQbc0u7rhvkP, ._2p9h7sf5EGrEVlsWxtvUPH .ClipManager,
+    ._1tQy-wDVMFDobGfNObgSHR, ._2rxrVvbku0AC8Qbequ4-z9, ._1J28NGrw629-j5cVtncv_,
+    .GenericConfirmDialog:is(.YmQ9vcw08n7STkTEQLiYW, ._2siQZCB9yAOkiG8N-zRZEe)
+  )) {
+    background: #1f2229 !important;
+
+    &[data-twb-acrylic] {
+      background: transparent !important;
+    }
+
+    & :is(body, #root, #popup_target) {
+      background: transparent !important;
+    }
+
+    & .PopupFullWindow {
+      background: rgba(36, 42, 52, .24) !important;
+    }
+
+    /* Update News shares its dialog class with another Steam popup. */
+    &:has(._31Kkeb6BIUOVu8QL-dgtY- ._2JQwVCR2d_haTggP2MFPQ4) {
+      & .PopupFullWindow { background: rgba(22, 29, 40, .82) !important; }
+      /* Expose the desktop only after the native backdrop is ready. */
+      &[data-twb-acrylic] .PopupFullWindow {
+        background: rgba(22, 29, 40, .25) !important;
+        box-shadow: inset 0 0 0 1px rgba(218, 232, 247, .22);
+      }
+      & :is(.ModalPosition_Content, .DialogContent, .DialogContent_InnerWidth, .DialogBody, ._2JQwVCR2d_haTggP2MFPQ4) {
+        background: transparent !important;
+        backdrop-filter: none !important;
+      }
+    }
+
+    /* Help dialogs use both a direct modal and a nested DialogContent. */
+    &:has(:is(._2TAQYpbxatDYN3Ex76KX5u, .q5OA-x6LcVkvtLCGp-8JC, .FFIKUQ7BGKw6vO1voazlr, ._3v2Gg_GCpLHpHQDLFQ7cvI.hYVp3sXyS0uYfJnzVoK-m)) {
+      & .PopupFullWindow { background: rgba(28, 36, 48, .64) !important; }
+      & :is(.ModalPosition_Content, .DialogContent, .DialogContent_InnerWidth, .DialogBody) {
+        background: transparent !important;
+        backdrop-filter: none !important;
+      }
+
+      & :is(.Cw--cBWy7v1Ey1JF0VkBN, .YvsXGGpc_ep7jT-hmQxZe, ._3f3VJUtyLXUf_JDFE-BaQ6) {
+        background: rgba(16, 23, 33, .64) !important;
+        border-color: transparent;
+        border-radius: 4px !important;
+        box-shadow: inset 0 0 0 1px rgba(208, 224, 242, .18) !important;
+      }
+
+      & :is(._32eeZuly3nnz3cMXdSgyj9, ._13282V5ayJpcjQcM2DtB-z, .RRhNQ2haTbK9z71YoH2R3, .DialogBodyText) {
+        color: #dbe5ef;
+      }
+      & button.DialogButton:enabled:not(.Primary, .Disabled, .Destructive, [aria-disabled="true"], :hover, :focus-visible) {
+        background: rgba(71, 84, 102, .72);
+      }
+    }
+
+    /* The outer modal wrapper would otherwise paint a second, nearly opaque surface. */
+    & :is(
+      .PopupFullWindow > .ModalPosition > .ModalPosition_Content,
+      .ModalPosition_Content:has(:is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL)))
+    ) {
+      background: transparent !important;
+      backdrop-filter: none !important;
+    }
+
+    & :is(
+      ._3few7361SOf4k_YuKCmM62,
+      ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL),
+      :is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL))
+        :is(.OX7USkJ5dDP_icD00Gal6, .ZjHHXZlnZhCahNrBFplWc, .CFTLX2wIKOK3hNV-fS7_V, ._3mgb-3_dHk3POEOVOh0Dvp),
+      ._21_rrXIoZ7yQbc0u7rhvkP, ._2p9h7sf5EGrEVlsWxtvUPH, ._2p9h7sf5EGrEVlsWxtvUPH .ClipManager,
+      ._1tQy-wDVMFDobGfNObgSHR, ._2rxrVvbku0AC8Qbequ4-z9,
+      ._2TAQYpbxatDYN3Ex76KX5u, .q5OA-x6LcVkvtLCGp-8JC, .FFIKUQ7BGKw6vO1voazlr, ._3v2Gg_GCpLHpHQDLFQ7cvI.hYVp3sXyS0uYfJnzVoK-m,
+      .DialogContent:has(:is(._2rxrVvbku0AC8Qbequ4-z9, ._1J28NGrw629-j5cVtncv_))
+    ) {
+      background: transparent !important;
+    }
+
+    & :is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL))
+      :is(._2kwFFHckg8jvnwJfg9-la8, ._1d6VIquCc410kNE7rDAje6) {
+      background: rgba(34, 42, 53, .14) !important;
+    }
+
+    & :is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL))
+      .eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI:not(:hover, :focus-within) {
+      background-color: rgba(40, 47, 59, .22);
+    }
+
+    & ._3few7361SOf4k_YuKCmM62 button.DialogButton.JA6JIY08WWMEfWP-sZkZ2:not(:hover, :focus-visible) {
+      background: rgba(40, 47, 59, .24);
+    }
+
+    /* Family members, recording options and the update policy use their own cards. */
+    & ._3few7361SOf4k_YuKCmM62 :is(
+      ._2LyGIHuQ8SFKb5T262YUvg, ._3Vl2zkYPoCpw1q_1n28D3z,
+      ._7EGqd8bdiXJBd2fj5Hh8r[aria-checked="false"]:not(:hover, :focus-within, .gpfocus)
+    ) {
+      background-color: rgba(40, 47, 59, .24);
+    }
+
+    & ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL) .DialogBody {
+      & :is(._3sXdOJ9DEh5zdS54_ptwgW, .pht3SaejGcAJEjNG8d6nd,
+        ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG) {
+        background-color: rgba(40, 47, 59, .24);
+      }
+
+      & ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG:is(:hover, :focus-within) {
+        background-color: rgba(51, 60, 74, .50);
+      }
+
+      & :is(._1SKB0Xc7OpWlOlr-wSi8ho, .X3pN_ESh0aoxmm2nK65Hu, ._2TJyz1F52D-aTOe8RdwFIK) {
+        background-color: rgba(63, 73, 87, .37);
+      }
+    }
+
+    & ._1J28NGrw629-j5cVtncv_ .eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI {
+      background-color: rgba(40, 47, 59, .22);
+    }
+
+    & ._1f9_BgoyE1cjqyeKD8dh9u :is(.YzIcpcz4oFx-nndxro5jE, ._162CJAH8jPwIYGGg5Q2YIc) {
+      background: rgba(34, 42, 53, .23) !important;
+    }
+
+    & :is(
+      .zhaKeChn9HPNSMtk0ami_ ._1e6tjguQEHdYIehM9aRmO5,
+      ._2rxrVvbku0AC8Qbequ4-z9 ._2_4_nZy-T2C3pHa81tGH76
+    ) {
+      background: rgba(29, 35, 45, .19) !important;
+    }
+
+    & :is(
+      .zhaKeChn9HPNSMtk0ami_ ._3m0MnUo45wjLOfNLpZ-3KH,
+      ._2rxrVvbku0AC8Qbequ4-z9 ._2cIK-w-zexbpzoh8jWH-tn
+    ) {
+      background: rgba(63, 73, 87, .35) !important;
+    }
+  }
+
+  /* Steam also shows restore and activation as overlays within the client. */
+  .FullModalOverlay:has(.GenericConfirmDialog:is(.YmQ9vcw08n7STkTEQLiYW, ._2siQZCB9yAOkiG8N-zRZEe)) .ModalOverlayBackground {
+    background: rgba(17, 22, 30, .15);
+  }
+
+  /* Steam keeps a hidden modal position in the parent while a native dialog is open. */
+  html[data-twb-acrylic] .FullModalOverlay:has(.ModalOverlayContent.active .ModalPosition.Hidden)
+    > .ModalOverlayBackground {
+    background: rgba(17, 22, 30, .28);
+  }
+
+  html:not(.ModalDialogPopup, [data-twb-utility-window], :has(> body.ModalDialogBody))
+    .ModalPosition > .ModalPosition_Content:has(.GenericConfirmDialog:is(.YmQ9vcw08n7STkTEQLiYW, ._2siQZCB9yAOkiG8N-zRZEe)) {
+    background: rgba(31, 37, 47, .42) !important;
+    backdrop-filter: blur(22px);
+
+    & :is(.DialogContent, .DialogContentTransition, .DialogContent_InnerWidth, .DialogBody) {
+      background: transparent !important;
+    }
+  }
+
+  .PopupFullWindow:has(.GenericConfirmDialog:is(.YmQ9vcw08n7STkTEQLiYW, ._2siQZCB9yAOkiG8N-zRZEe)) .DialogContent {
+    background: transparent !important;
+  }
+}
+
+@media (forced-colors: none) {
+  :root {
+    --twb-utility-accent: var(--twb-utility-accent-override, var(--twb-active-accent, #1a9fff));
+    --twb-utility-button: linear-gradient(110deg,
+      color-mix(in srgb, var(--twb-utility-accent) 40%, #11161e),
+      color-mix(in srgb, var(--twb-utility-accent) 25%, #11161e));
+  }
+
+  :is(._3few7361SOf4k_YuKCmM62 ._2rjVTGz8aLvqOdz5v2gq5C,
+      ._3few7361SOf4k_YuKCmM62 ._3aOHbtFJ8uSR7XH0WFQ8vv,
+      ._1f9_BgoyE1cjqyeKD8dh9u .YzIcpcz4oFx-nndxro5jE .hXJt8CFzzitOG3moJEGg-) {
+    color: var(--twb-utility-accent);
+  }
+
+  ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL) {
+    & ._2rjVTGz8aLvqOdz5v2gq5C,
+    & .DialogBody .r3hOLjghfVd2FkvKjlsrO > [role="link"]:not([aria-disabled="true"]) {
+      color: color-mix(in srgb, var(--twb-utility-accent) 65%, #f2f5f9);
+    }
+
+    & .DialogBody .r3hOLjghfVd2FkvKjlsrO > [role="link"]:is(:hover, :focus-visible) {
+      text-decoration: underline;
+    }
+
+    & .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG.dB7T-kfL2b2b0jd9Zg9fa {
+      background-color: color-mix(in srgb, var(--twb-utility-accent) 27%, rgba(34, 43, 57, .66));
+
+      & ._2d_FE9TOpHt1FsYhLEpjCp {
+        border-left-color: var(--twb-utility-accent);
+      }
+
+      & input[type="radio"][name="beta_branch"]:enabled {
+        accent-color: var(--twb-utility-accent);
+      }
+    }
+  }
+
+  :is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL))
+    ._1-vlriAtKYDViAEunue4VO._2DpXjzK3WWsOtUWUrcuOG7 {
+    background-color: color-mix(in srgb, var(--twb-utility-accent) 27%, #29313e);
+  }
+
+  :is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL))
+    [role="checkbox"][aria-checked="true"]:not(
+    [aria-disabled="true"], .Disabled, .aIeh3X5T2M074RLW1qn6_, .BnxpdLzcXhMYc68w5MR1K,
+    ._6Dt9tb8Pk5r78_GplsFr6, .hBJA7sc7szpcoeOdRRfsP
+  ) > :is(._2bl0iQ9xigbq4Zd1NI6NZl, .rO-Zk4ZilDPlazAE6kzBW, ._3AYKfNpTA3jTlU7mXMNjJz, ._2kcv1F2fOdtLJN-0rLjzbd)::before {
+    background-color: var(--twb-utility-accent);
+  }
+
+  ._3few7361SOf4k_YuKCmM62 [role="slider"]:not(
+    [aria-disabled="true"], .Disabled, ._35GyZGA7tDmWzs9spPBe41, ._1IJAbfO936b1Tc4kM3BkOU
+  ) .SliderTrack {
+    --left-track-color: var(--twb-utility-accent);
+  }
+
+  ._3few7361SOf4k_YuKCmM62 .Shared_Radio_Group:not(._3hmGW9wIxNIoPPu1aS7rFm, [aria-disabled="true"])
+    .RadioButton[aria-checked="true"]:not(._3hmGW9wIxNIoPPu1aS7rFm, [aria-disabled="true"]) {
+    background-image: var(--twb-utility-button);
+  }
+
+  ._3few7361SOf4k_YuKCmM62
+    ._7EGqd8bdiXJBd2fj5Hh8r[role="radio"][aria-checked="true"]:not([aria-disabled="true"])
+    > ._2sQtvR60AbFF5UzDwY9hit._1gKI37LOWj1Df3QSnxvKyF {
+    background-color: var(--twb-utility-accent);
+  }
+
+  ._1f9_BgoyE1cjqyeKD8dh9u :is(
+    ._28eIRmQ229ntDIyQXTn3Ub._2kVw_wgJd5TfnNePlpwmN,
+    ._2T45kYJmyvQWyxytQeohuY._3JYigpIF46lZDATkhxHZmZ
+  ):not(._36CGU2t5Vavx0_9dwem6kb) {
+    background-color: var(--twb-utility-accent);
+  }
+
+  :is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL),
+      ._1tQy-wDVMFDobGfNObgSHR, ._2rxrVvbku0AC8Qbequ4-z9)
+    .DialogDropDown_Arrow .SVGIcon_DownArrowContextMenu {
+    fill: var(--twb-utility-accent);
+  }
+
+  :is(._1tQy-wDVMFDobGfNObgSHR, ._2rxrVvbku0AC8Qbequ4-z9, ._2n6FNLKyb6al_YPk13xS7S ._2qURXDJ4ZtfSVOesDk7A73)
+    .DialogCheckbox.Active:not(.Disabled) .SVGIcon_DialogCheck path {
+    stroke: var(--twb-utility-accent);
+  }
+
+  /* The storage manager's clock SVG has no class. */
+  ._2n6FNLKyb6al_YPk13xS7S:not(.BasicUI *) .d9dlNsZ74TUTz3j0b1Syi ._g4ceYb5tVuSmXg0aNEdR
+    ._1L9a0QuKYIDA8pw0ztz0tr:has(> svg > path[d^="M18 33C26.2843"]) :is(svg, ._2B8djgiwv5XCyvzl7GxWBA),
+  ._3few7361SOf4k_YuKCmM62 ._3yWMUlNE_QWYXXLYK4w1JH a.Y3rOv1wCYOc9BotZgl4QG,
+  ._3few7361SOf4k_YuKCmM62 .eKmEXJCm_lgme24Fp_HWt:not(.aIeh3X5T2M074RLW1qn6_, [aria-disabled="true"])
+    ._1W1to_azoBRG95oNAFpf9Q a:any-link {
+    color: color-mix(in srgb, var(--twb-utility-accent) 50%, #f2f5f9);
+  }
+
+  ._3few7361SOf4k_YuKCmM62 ._1W1to_azoBRG95oNAFpf9Q a:any-link:is(:hover, :focus-visible) {
+    text-decoration: underline;
+  }
+
+  ._2rxrVvbku0AC8Qbequ4-z9 ._2SvsKGOQeIoV8laKj5Ql5s ._2YSm1vJtLeKb9BbihsLY1F
+    ._2_4_nZy-T2C3pHa81tGH76 :is(._3vedM8he3cvXOGRug4HKZE, ._3vedM8he3cvXOGRug4HKZE:hover) {
+    background: linear-gradient(to right,
+      color-mix(in srgb, var(--twb-utility-accent) 40%, rgba(32, 38, 50, .58)),
+      rgba(35, 38, 46, .35));
+  }
+
+  ._2rxrVvbku0AC8Qbequ4-z9 .DialogRoundCheckboxField_Control.Active:not(.Disabled) .DialogRoundCheckboxField_InnerCircle {
+    background: var(--twb-utility-accent);
+  }
+
+  ._2rxrVvbku0AC8Qbequ4-z9 ._2SvsKGOQeIoV8laKj5Ql5s ._2X_ZpO2X_CIOIEfml3ZTcX
+    ._2KYMMVVayBKt9_rEg88mBZ:is(.B0KOfNkg7hq7nxHumDWOJ, ._3pbT219wBus5oyCafaW8dR):enabled:not(.Disabled) {
+    background-image: var(--twb-utility-button);
+  }
+
+  :is(.ModalDialogPopup, .FullModalOverlay, .DialogContent, [data-twb-utility-window])
+    button.DialogButton.Primary:enabled:not(.Disabled, .Destructive, .Destructive *, .BasicUI *, .GamepadMode *, [aria-disabled="true"]) {
+    background-image: var(--twb-utility-button);
+  }
+
+  :is(._2TAQYpbxatDYN3Ex76KX5u, .q5OA-x6LcVkvtLCGp-8JC, .FFIKUQ7BGKw6vO1voazlr, ._3v2Gg_GCpLHpHQDLFQ7cvI.hYVp3sXyS0uYfJnzVoK-m) button.DialogButton:enabled:not(.Disabled, [aria-disabled="true"]):is(:hover, :focus-visible) {
+    background: var(--twb-utility-button);
+    box-shadow: inset 0 0 0 1px var(--twb-utility-accent);
+  }
+
+  .ModalPosition:not(.Destructive) > .ModalPosition_Content:has(
+    .GenericConfirmDialog:is(.YmQ9vcw08n7STkTEQLiYW, ._2siQZCB9yAOkiG8N-zRZEe)
+  ) > .ModalPosition_TopBar {
+    background: linear-gradient(to right, var(--twb-utility-accent),
+      color-mix(in srgb, var(--twb-utility-accent) 45%, #11161e));
+  }
+}
+
+/* Update News footer belongs to the native window, outside the store page. */
+@media (forced-colors: none) {
+  ._31Kkeb6BIUOVu8QL-dgtY-:has(._2JQwVCR2d_haTggP2MFPQ4) ._1dkScx4uNaRq0A1SAI6ai4 {
+    & ._1XA-6q1B-Vz1kXj_29FB_c {
+      color: #f0f5fb;
+      text-shadow: 0 1px 2px #000, 0 0 4px #111925;
+    }
+    & button.DialogButton:enabled {
+      background: rgba(35, 46, 62, .75);
+      box-shadow: inset 0 0 0 1px rgba(215, 228, 245, .22);
+      color: white;
+      border-radius: 4px;
+      &:is(:hover, :focus-visible) {
+        background: var(--twb-utility-button);
+        box-shadow: inset 0 0 0 1px var(--twb-utility-accent);
+      }
+    }
+  }
+}
+
+/* Both desktop achievement views ship their own list and row classes. */
+@media (forced-colors: none) and (prefers-reduced-transparency: no-preference) and (prefers-contrast: no-preference) {
+  :is(._1UXC2lGcmNTGepRJTwtuH0, .w90opbLiWlZ1xgZVi51an):not(.BasicUI *, .GamepadMode *) {
+    background-color: rgba(32, 40, 53, .90);
+
+    & :is(._2Kmn7fJOkLT4KyWl467a9M, ._2cIsMgTamV-qptkDKO0XNC, ._316Uo4SBrQ_beBdSYn2HNO, ._3SGC6De_ZUjSViw20mnvYv) {
+      background: rgba(27, 34, 44, .66);
+      box-shadow: inset 0 0 0 1px rgba(208, 224, 242, .18);
+    }
+  }
+}
+
+/* The current achievement dialog uses a virtualized table with its own background. */
+@media (forced-colors: none) {
+  .ModalPosition_Content:has(._1BnbXfdEvRubouJucJRU7z, ._1UXC2lGcmNTGepRJTwtuH0, .w90opbLiWlZ1xgZVi51an):not(.BasicUI *, .GamepadMode *) {
+    --twb-achievement-dialog: #161d26;
+    background: var(--twb-achievement-dialog) !important;
+    backdrop-filter: none;
+    border-radius: 4px;
+
+    & :is(._1UXC2lGcmNTGepRJTwtuH0, .w90opbLiWlZ1xgZVi51an) {
+      background: transparent !important;
+    }
+
+    & ._1BnbXfdEvRubouJucJRU7z {
+      --color-greyneutral-4: var(--twb-achievement-dialog);
+      --color-greyneutral-7: #35404d;
+    }
+  }
+}

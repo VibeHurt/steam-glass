@@ -1,0 +1,18 @@
+@import url("./popup-surfaces.css");
+
+/* Keep the native popup canvas clear around the painted menu. Some builds
+   create a bare contents node when opening a detached menu over a webview. */
+html,
+html body,
+#root,
+#popup_target {
+  background: transparent !important;
+}
+
+._2EstNjFIIZm_WUSKm5Wt7n:not(
+  .PP7LM0Ow1K5qkR8WElLpt *, ._3pofGqV0buiKAfMPEs3_82 *,
+  .Eq8Px4ixn5sAFSR6_9wWQ *, ._1UgM1Pm8SbTWX7_2f-crGt *
+) {
+  background: rgba(45, 51, 61, .89) !important;
+  backdrop-filter: blur(20px);
+}

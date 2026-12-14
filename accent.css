@@ -1,0 +1,1311 @@
+@media not (forced-colors: active) {
+  :root {
+    --twb-active-accent: var(--twb-accent-override, var(--twb-accent, #1a9fff));
+    --twb-accent-hover: color-mix(in srgb, var(--twb-active-accent) 68%, white);
+    --twb-community-accent-text: color-mix(in srgb, var(--twb-active-accent) 58%, #eef2f7);
+    --twb-community-reading-accent: color-mix(in srgb, var(--twb-active-accent) 16%, #f4f7fa);
+    --twb-community-accent-border: color-mix(in srgb, var(--twb-active-accent) 60%, #617289);
+    --twb-community-accent-panel: color-mix(in srgb, var(--twb-active-accent) 16%, rgba(32, 40, 53, .56));
+    --twb-community-accent-panel-hover: color-mix(in srgb, var(--twb-active-accent) 28%, rgba(32, 40, 53, .66));
+    --twb-community-accent-button: linear-gradient(105deg,
+      color-mix(in srgb, var(--twb-active-accent) 42%, #24303d),
+      color-mix(in srgb, var(--twb-active-accent) 25%, #24303d));
+    --twb-community-profile-banner: linear-gradient(105deg, transparent,
+      color-mix(in srgb, var(--twb-active-accent) 24%, transparent) 54%, transparent);
+  }
+
+  /* Selected super-navigation tab and underline. */
+  ._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
+    color: var(--twb-active-accent);
+    text-shadow: 0 0 1px var(--twb-active-accent);
+  }
+
+  ._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ::after {
+    background-color: var(--twb-active-accent);
+  }
+
+  .EDl_mzaY3WxkgmYVD8W4d:not(.BasicUI *, .GamepadMode *) {
+    & .DialogCheckbox.Active:not(.Disabled) .SVGIcon_DialogCheck path {
+      stroke: var(--twb-active-accent);
+    }
+
+    & ._1BAKXmqQdWRWmWX9_CbhuY:not(.Disabled, [aria-disabled="true"]):is(:hover, :focus-within) {
+      background: var(--twb-community-accent-panel-hover);
+      color: white;
+    }
+  }
+
+  /* The sidebar's filter and the shelf's Ready to Play marker use SVG paint. */
+  ._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6._1QFFkxM5hw-43miIiylbwq {
+    --twb-filter-color: var(--twb-active-accent);
+  }
+
+  ._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6._1QFFkxM5hw-43miIiylbwq:hover {
+    --twb-filter-color: var(--twb-accent-hover);
+  }
+
+  .DesktopUI ._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6._1QFFkxM5hw-43miIiylbwq :is(svg, svg g path) {
+    fill: var(--twb-filter-color);
+  }
+
+  .DesktopUI ._1ZS_xta5HMXzR8JgxDH6n7 ._1PgAonvorr0o_NMxNKiDFU ._3mzKdQXht__YHo6PX1LmB6._1QFFkxM5hw-43miIiylbwq svg :is(path, line, polyline, circle) {
+    stroke: var(--twb-filter-color);
+  }
+
+  ._23SnllqT_AqZ1C_QHcNQ4Z .SVGIcon_ReadyToPlay circle {
+    stroke: var(--twb-active-accent);
+  }
+
+  ._23SnllqT_AqZ1C_QHcNQ4Z .SVGIcon_ReadyToPlay path,
+  ._3FANRciKpE0JwJmbRFZsdc svg :is(circle, path) {
+    fill: var(--twb-active-accent);
+  }
+
+  ._3t1pLSlyQNch796PyUolcK ._38IOu1p2yIVM7uP-dMWew6,
+  ._2-O4ZG0KrnSrzISHBKctFQ:is(._1LVQp3h_vGOZ8TuDUEge0k, ._1yaIZGJb4PvyjF3_SSQxFx),
+  .contextMenuItem:not(:hover) ._2QcdrheE9WasLLyJYHymUv._33a4zs_vxXCtw7vFTwb3XG {
+    color: var(--twb-active-accent);
+  }
+
+  ._2-O4ZG0KrnSrzISHBKctFQ._1LVQp3h_vGOZ8TuDUEge0k._1UBpAXP408Ez_L_mXhW5Q9,
+  ._1UBpAXP408Ez_L_mXhW5Q9 ._2-O4ZG0KrnSrzISHBKctFQ._1LVQp3h_vGOZ8TuDUEge0k,
+  ._2-O4ZG0KrnSrzISHBKctFQ:not(._10GdoB3tQXXGFToQ3yY_SK) ._1vO6BoiVslZgs1kqDGdUs8 ._3uk3F1BmAJQR6rl1TPcaif {
+    color: var(--twb-accent-hover);
+  }
+
+  /* Steam Cloud warnings keep their own status color. Only tint the game title. */
+  ._2-O4ZG0KrnSrzISHBKctFQ:is(.cMb2tLY-QjdRohM5U6Btp, ._26PT_OTo7-JDunJWeZgjT8):not(._10GdoB3tQXXGFToQ3yY_SK) {
+    color: var(--twb-community-reading-accent);
+    & ._2SXJM0PeFEi3gbC7V3S5pE { color: var(--twb-community-reading-accent); }
+    &:is(:hover, ._1UBpAXP408Ez_L_mXhW5Q9, ._1UBpAXP408Ez_L_mXhW5Q9 *, ._3cMVyOc-9F9Jvp3uKF7_xj) {
+      background-color: color-mix(in srgb, var(--twb-active-accent) 18%, #263142);
+    }
+  }
+
+  /* Downloads retain separate network, disk and paused indicators. */
+  ._1bq4x9pa4-9RLY-dXWUZTp ._3kXEpnxa2qb5znYMSbKT0p:not(:hover, :focus-visible) {
+    color: var(--twb-active-accent);
+  }
+
+  ._1bq4x9pa4-9RLY-dXWUZTp ._3kXEpnxa2qb5znYMSbKT0p:is(:hover, :focus-visible) {
+    color: var(--twb-accent-hover);
+  }
+
+  ._1bq4x9pa4-9RLY-dXWUZTp ._1vMU1vG5ZtLihr3mfXUymR:not(.HifZB5TP6WNuubp1dzyxS, ._2XedpgsgZ3gMAUuPRtnfld) > div {
+    background-color: var(--twb-active-accent);
+  }
+
+  ._1bq4x9pa4-9RLY-dXWUZTp ._1vMU1vG5ZtLihr3mfXUymR._2mLZnQr2HzWQ1K8D8xouc-:not(.HifZB5TP6WNuubp1dzyxS, ._2XedpgsgZ3gMAUuPRtnfld) > div {
+    background-color: color-mix(in srgb, var(--twb-active-accent) 50%, transparent);
+  }
+
+  ._1bq4x9pa4-9RLY-dXWUZTp :is(.Ayu--dDVVaKmP2gNYPAQ0, .hGZq446tJ_aWpDLU9rRSM) ._33jqEbo2sBXJZ08w9BkdEM svg {
+    color: var(--twb-active-accent);
+  }
+
+  ._1bq4x9pa4-9RLY-dXWUZTp ._1BxZDLT8KveuJzn-1q4NTP .OS07NfYlp6v-Eh5oQ7dwn {
+    color: color-mix(in srgb, var(--twb-active-accent) 50%, transparent);
+  }
+
+
+  /* Modern controls select individual shades for idle, hover, pressed and focus. */
+  [data-accent-color="blue"] :is(button, [role="tab"], [role="switch"], [role="checkbox"], [role="combobox"], [role="slider"]):not(
+      .online *, .in-game *, [data-accent-color]:not([data-accent-color="blue"]) *,
+      :has(.playerAvatar, .friend_status, .persona, ._3a3KjxO7NqnVAjxtVypiCk)) {
+    --color-accent-1: color-mix(in srgb, var(--twb-active-accent) 6%, #10151c);
+    --color-accent-2: color-mix(in srgb, var(--twb-active-accent) 12%, #10151c);
+    --color-accent-3: color-mix(in srgb, var(--twb-active-accent) 21%, #10151c);
+    --color-accent-4: color-mix(in srgb, var(--twb-active-accent) 31%, #10151c);
+    --color-accent-5: color-mix(in srgb, var(--twb-active-accent) 41%, #10151c);
+    --color-accent-6: color-mix(in srgb, var(--twb-active-accent) 52%, #10151c);
+    --color-accent-7: color-mix(in srgb, var(--twb-active-accent) 72%, #10151c);
+    --color-accent-8: var(--twb-active-accent);
+    --color-accent-9: color-mix(in srgb, var(--twb-active-accent) 90%, white);
+    --color-accent-10: color-mix(in srgb, var(--twb-active-accent) 78%, white);
+    --color-accent-11: var(--twb-accent-hover);
+    --color-accent-12: var(--twb-community-reading-accent);
+  }
+
+  /* Steam uses the same blue button skins in Store queues, Community hubs and dialogs. */
+  :is(.btn_blue_white_innerfade, .btn_darkblue_white_innerfade, .btn_blue_steamui,
+      .btnv6_blue_hoverfade, .btnv6_lightblue_blue, .btnv6_blue_blue_innerfade, .btn_royal_blue):not(
+      .btn_disabled, .disabled, :disabled, [aria-disabled="true"]) {
+    color: var(--twb-community-accent-text) !important;
+    background: var(--twb-community-accent-panel);
+
+    & > span { background: transparent; }
+
+    &:is(:hover, :focus-visible, .btn_active, .active, [aria-pressed="true"]) {
+      color: white !important;
+      background: var(--twb-community-accent-button) !important;
+    }
+  }
+
+  body.v6.app {
+    & :is(.game_review_summary.positive, .details_block a, .dev_row a, .glance_ctn .more_btn,
+        .all_languages, .game_language_options td.checkcol span, .block a.linkbar,
+        a.communitylink_achivement_plusmore, .game_page_autocollapse_readmore,
+        .sysreq_tab.active, .discselect_tab.active, .game_area_dlc_name, .queue_menu_arrow) {
+      color: var(--twb-community-accent-text);
+    }
+
+    & :is(.app_tag, .game_area_details_specs a.name, a.game_area_details_specs_ctn .label) {
+      color: var(--twb-community-accent-text);
+      background: var(--twb-community-accent-panel);
+    }
+
+    & :is(.app_tag, .game_area_details_specs a.name, a.game_area_details_specs_ctn):is(:hover, :focus-visible),
+    & a.game_area_details_specs_ctn:is(:hover, :focus-visible) .label,
+    & .block a.linkbar:is(:hover, :focus-visible) {
+      background: var(--twb-community-accent-button);
+      color: white;
+    }
+
+    & :is(.highlight_ctn, [data-featuretarget="gamehighlight-desktopcarousel"])
+      :is(.slider_ctn .slider_left, .slider_ctn .slider_right, .slider .handle, .dhoOKL-yTAw- ._1WAcs3o8Lg4-, .dhoOKL-yTAw- .JIdk89M-jjc-) {
+      background: var(--twb-community-accent-panel);
+      color: #eef3f8;
+
+      &:not(.disabled, [aria-disabled="true"]):is(:hover, :focus-visible, .active) {
+        background: var(--twb-community-accent-button);
+        color: white;
+      }
+    }
+  }
+
+  /* Store labels remain legible over each game's artwork, including pages without a dark header. */
+  body.v6.app {
+    & :is(.breadcrumbs, .breadcrumbs :is(a, span)) {
+      background: none;
+      color: #e3ebf5;
+      text-shadow: 0 1px 2px #101820, 0 0 6px rgba(13, 21, 30, .78);
+    }
+
+    & .breadcrumbs a:is(:hover, :focus-visible) {
+      color: white;
+      text-decoration: underline;
+    }
+
+    & :is(.glance_ctn .subtitle, .glance_ctn .release_date .date, .glance_ctn .user_reviews .title,
+        .glance_ctn .user_reviews_summary_row .responsive_reviewdesc, .glance_ctn .user_reviews_summary_row > .summary + span,
+        .glance_ctn .user_reviews_summary_row .game_review_summary + span, .glance_tags_label,
+        .game_area_purchase_game :is(.package_contents, .package_contents a, .bundle_base_discount),
+        .rightcol.game_meta_data :is(.recommendation_reasons p, .details_block b, .game_language_options td),
+        #dlc_footer .dlc_footer_element:not(#dlc_show_all_link), .steam_curators_block .block_content, .no_curators_followed, .game_area_description h2.bb_tag, .game_area_play_stats .already_owned_description,
+        .ix-tBm6Bho8- .V9KeuIO8sXU-, .SjH6VoSyhLw- > :last-child) {
+      color: #d5dfeb;
+    }
+
+    & :is(.glance_ctn .subtitle, .glance_ctn .release_date .date, .glance_ctn .user_reviews .title,
+        .glance_ctn .user_reviews_summary_row .responsive_reviewdesc, .glance_ctn .user_reviews_summary_row .game_review_summary + span,
+        .glance_tags_label) {
+      text-shadow: 0 1px 2px rgba(10, 16, 24, .82);
+    }
+
+    & .V9KeuIO8sXU- > div:last-child > a,
+    & .rightcol.game_meta_data .recommendation_reasons a:not(.friend_block_holder, .game_review_summary) {
+      color: var(--twb-community-accent-text);
+    }
+
+    & .ds_flag.ds_completetheset,
+    & .k4U-U7-NtBA- .LIRlEhTkRY0-.xWJ-3g1C64c-,
+    & .game_area_dlc_row :is(.dlc_highlight_reason, .ds_flag.ds_owned_flag, .ds_flag.ds_wishlist_flag) {
+      background-color: color-mix(in srgb, var(--twb-active-accent) 50%, #212b37);
+      color: #f4f7fb;
+    }
+
+    & .steam_curators_block .block_header .right a { padding: 4px 8px; }
+
+    & :is(#dlc_footer #dlc_show_all_link, .SjH6VoSyhLw- > button, .game_area_dlc_section .block_header .right a,
+        .steam_curators_block :is(.block_header .right a, .block_header a.right, a.btnv6_blue_hoverfade),
+        .game_description_column .block .block_header .right a) {
+      background: var(--twb-community-accent-panel);
+      color: var(--twb-community-accent-text);
+      border-color: var(--twb-community-accent-border);
+      border-radius: 4px;
+
+      &:is(:hover, :focus-visible) {
+        background: var(--twb-community-accent-button);
+        color: white !important;
+      }
+    }
+  }
+
+  /* Store controls use the accent. Review verdict thumbnails and artwork retain their own colors. */
+  :is([data-featuretarget="store-menu-v7"], .XLbP8xOkCYw-, .WCG-2-OYepA-):not(.BasicUI *, .GamepadMode *, .gamepadui *) {
+    & form[role="search"] input[name="term"]:hover {
+      border-color: var(--twb-community-accent-border);
+    }
+
+    & form[role="search"] input[name="term"]:focus {
+      background-color: var(--twb-web-field, #212935);
+      border-color: var(--twb-active-accent);
+      outline-color: var(--twb-active-accent);
+      box-shadow: inset 0 0 0 1px var(--twb-active-accent);
+    }
+
+    & [role="navigation"] button[aria-expanded]:is(:hover, :focus-visible, [aria-expanded="true"]) {
+      color: var(--twb-community-accent-text);
+      text-shadow: none;
+
+      & :is(.vph-SVDaiKo-, .IG5AcX8yPdI-) { background: var(--twb-active-accent) !important; }
+    }
+
+    & [role="navigation"] button[aria-expanded]:focus-visible {
+      outline: 2px solid var(--twb-active-accent);
+      outline-offset: -3px;
+    }
+
+    & .O2jUvAs3OiU- .YmtQkHMBLzw- a.KKRHY2AccFo- {
+      color: var(--twb-community-accent-text);
+      &:is(:hover, :focus-visible) { color: white; }
+    }
+
+    & .WHV9yn7TELM- :is(.Un3zTmTFcr4-, a.G2kxyJoDZqw-) {
+      color: var(--twb-community-accent-text);
+
+      &:is(:hover, :focus-visible) { color: white; }
+    }
+
+    & .WHV9yn7TELM- a.G2kxyJoDZqw- {
+      background: var(--twb-community-accent-panel);
+      &:is(:hover, :focus-visible) { background: var(--twb-community-accent-button); }
+    }
+
+    & .WHV9yn7TELM- .NKayr3t9P6Q- .ow46A2R3ru4- a.fHaybiqsJ6M- {
+      background: var(--twb-community-accent-button);
+      color: white;
+      &:is(:hover, :focus-visible) { box-shadow: inset 0 0 0 2px var(--twb-community-accent-border); }
+    }
+
+    & .WHV9yn7TELM- a:not(.fHaybiqsJ6M-, .G2kxyJoDZqw-):is(:hover, :focus-visible) {
+      color: var(--twb-community-accent-text);
+    }
+  }
+
+  body.v6.app {
+    & :is(.queue_btn_menu > .queue_menu_arrow, [data-featuretarget="store-sidebar-accessibility-info"] summary,
+        .recommendation_area_ctn h4, .game_description_column .block .block_header .right a,
+        .friend_blocks_row .friend_block_header, .friend_blocks_row .friend_block_header a,
+        .friend_blocks_row a:has(+ .friend_blocks_twoxtwo), .friend_blocks_row > .friends_list_header,
+        [data-featuretarget="store-sidebar-accessibility-info"] .d7UCTQDYGFg-,
+        [data-featuretarget="creatorhome-carousel"] .FollowButton) {
+      color: var(--twb-community-accent-text) !important;
+    }
+
+    & :is([data-featuretarget="store-sidebar-accessibility-info"] summary,
+        [data-featuretarget="creatorhome-carousel"] .FollowButton) {
+      background: var(--twb-community-accent-panel);
+      &:is(:hover, :focus-visible, :focus-within) { background: var(--twb-community-accent-button); }
+    }
+
+    & .queue_ctn {
+      & :is(a, button) > span > svg,
+      & :is(a, button) > svg {
+        color: #f0f4f8;
+        filter: grayscale(1) brightness(1.65);
+      }
+
+      & .ico16:is(.arrow_next, .arrow_down, .arrow_up),
+      & :is(a, button)[href*="/explore"] img,
+      & :is(a, button)[href*="/explore"] > span::after {
+        filter: grayscale(1) brightness(1.65);
+      }
+
+      & .queue_btn_menu > .queue_menu_arrow {
+        background: var(--twb-community-accent-panel);
+      }
+
+      & .queue_btn_menu:is(:hover, :focus-within) > .queue_menu_arrow,
+      & .queue_menu_arrow:is(.queue_btn_active, [aria-expanded="true"]) {
+        background: var(--twb-community-accent-button);
+        color: white !important;
+      }
+
+      & .queue_menu_option:is(:hover, :focus-visible) { background: var(--twb-community-accent-panel-hover); }
+      & .queue_menu_option .option_subtitle { color: #c4d0dd; }
+
+      & :is(.queue_menu_arrow, .btnv6_blue_hoverfade, .btnv6_blue_blue_innerfade) svg {
+        & [fill]:not([fill="none"]) { fill: currentColor; }
+        & [stroke]:not([stroke="none"]) { stroke: currentColor; }
+      }
+
+      & :is(.queue_menu_arrow, .btnv6_blue_hoverfade, .btnv6_blue_blue_innerfade) img {
+        filter: grayscale(1) brightness(1.6);
+      }
+    }
+
+    & :is([data-featuretarget="creatorhome-carousel"], [data-featuretarget="storeitems-carousel"]) a.XSeLQJSkxyo- {
+      background: var(--twb-community-accent-button);
+      color: white;
+      &:is(:hover, :focus-visible) { box-shadow: inset 0 0 0 1px var(--twb-active-accent); }
+    }
+
+    & :is(#reportBtn img, .queue_ctn .btnv6_blue_hoverfade img, .recommendation_area .btnv6_grey_black img,
+        .recommendation_area .btnv6_blue_hoverfade img, .recommendation_area .vote_button_ctn img) {
+      filter: grayscale(1) brightness(1.55);
+    }
+
+    & [data-featuretarget="store-sidebar-accessibility-info"] svg path[fill="#67c1f5" i] {
+      fill: currentColor;
+    }
+    & :is([data-featuretarget="write-review"], [data-featuretarget="owned-game"]:has(.tckfqK5z-Ds-)) {
+      --color-blue-8: var(--twb-active-accent);
+      --color-blue-9: color-mix(in srgb, var(--twb-active-accent) 90%, white);
+      --color-blue-10: color-mix(in srgb, var(--twb-active-accent) 78%, white);
+      --color-blue-11: var(--twb-community-accent-text);
+      --color-blue-12: var(--twb-community-reading-accent);
+
+      & ._2GB3qMfl4Ks- {
+        color: #eef3f8;
+        fill: currentColor;
+      }
+
+      & input[type="checkbox"] { accent-color: var(--twb-active-accent); }
+    }
+
+
+    & .game_area_play_stats:has(textarea) {
+      & #review_container :is(h1, h2, h3, h4, .reviewTitle, .review_title, .title),
+      & #review_container > :first-child:not(form, hr, :has(textarea)),
+      & #review_container :is(form, :first-child:has(textarea)) > :first-child:not(form, hr, :has(textarea)) {
+        color: var(--twb-community-accent-text) !important;
+      }
+
+      & .ico16:is(.thumb_up, .thumb_down, .thumb_upv6, .thumb_downv6),
+      & .ico18:is(.thumb_up, .thumb_down) {
+        filter: grayscale(1) brightness(1.65);
+      }
+
+      & input[type="checkbox"] { accent-color: var(--twb-active-accent); }
+    }
+
+
+    & :is(.recommendation_area_ctn, [data-featuretarget="appreviews"]) input:is([type="checkbox"], [type="radio"], [type="range"]) {
+      accent-color: var(--twb-active-accent);
+    }
+  }
+
+  body.search_page {
+    & .searchtag {
+      background: var(--twb-community-accent-panel);
+      color: var(--twb-community-accent-text);
+    }
+
+    & :is(.tab_filter_control_row.checked, .tab_filter_control.checked) {
+      color: white;
+      background: var(--twb-community-accent-button);
+    }
+
+    & .tab_filter_control_row.checked > .tab_filter_control.checked { background: transparent; }
+
+    & .tab_filter_control:is(:hover, :focus-visible) {
+      box-shadow: inset 0 0 0 1px var(--twb-community-accent-border);
+    }
+
+    & .tab_filter_control:not(.checked):is(:hover, :focus-visible) { background: var(--twb-community-accent-panel-hover); }
+    & .range_input::-webkit-slider-runnable-track { background: var(--twb-active-accent); }
+    & #sort_by_trigger { color: var(--twb-community-accent-text); }
+    & :is(#sort_by_trigger, #term):focus-visible { outline: 2px solid var(--twb-active-accent); }
+  }
+
+  body.v6 :is(.ds_flag.ds_wishlist_flag, .search_result_row .ds_flag.ds_owned_flag) {
+    background-color: color-mix(in srgb, var(--twb-active-accent) 46%, #273443);
+    color: white;
+  }
+
+  html.responsive body.v7 .home_tab_button.active {
+    background: transparent;
+    border-color: var(--twb-active-accent);
+    box-shadow: inset 0 -2px var(--twb-active-accent);
+  }
+  body.v7 #tab_preview_container .game_review_summary.positive { color: var(--twb-community-accent-text); }
+
+  /* Activity options are created in a separate popup when the user opens the picker. */
+  #blotter_appselect_app.blotter_appselect { background: var(--twb-community-accent-button); }
+  #blotter_appselect_app_filterable, #blotter_appselect_app_options .blotter_appselect_options,
+  #blotter_appselect_app_options.blotter_appselect_options {
+    background: color-mix(in srgb, var(--twb-active-accent) 12%, #202835);
+    border-color: var(--twb-community-accent-border);
+  }
+  #blotter_appselect_app_filter { background-color: #202835; border-color: var(--twb-community-accent-border); }
+  #blotter_appselect_app_filter:focus-visible { outline: 2px solid var(--twb-active-accent); }
+  :is(#blotter_appselect_app_filterable, #blotter_appselect_app_options) div.option:is(:hover, :focus-visible, .selected) {
+    background: var(--twb-community-accent-button);
+  }
+
+  :is(.blotter_day_header_date, .blotter_group_announcement_headline a:any-link, .blotter_screenshot_title,
+      .blotter_comment_count, .blotter_vote_count, .blotter_group_announcement_rating_controls .rateUpCount) {
+    color: var(--twb-community-accent-text);
+  }
+  #blotter_page .blotter_day_header_divider { background-color: var(--twb-community-accent-border); }
+
+  .dynamiclink_box .dynamiclink_name, a.dynamiclink_box .dynamiclink_name, .dynamiclink_content .dynamiclink_name {
+    color: var(--twb-community-accent-text);
+    border-bottom-color: var(--twb-community-accent-border);
+  }
+  :is(.rightbox, .rightSectionHolder, .forumtopic_comments) :is(.weblink a, a.view_messages,
+      .doc_link a, .rightbox_list_option a, a.rightbox_list_option, a.whiteLink):is(:hover, :focus-visible),
+  .rightbox .rightbox_list_option:is(:hover, :focus-within) .forum_list_name,
+  .weblink a:is(:hover, :focus-visible), a.view_messages:is(:hover, :focus-visible) {
+    color: var(--twb-community-accent-text) !important;
+  }
+  .apphub_Discussion_Content .rightbox .btn_grey_white_innerfade:is(:hover, :focus-visible):not(.btn_disabled, :disabled) {
+    background: var(--twb-community-accent-button);
+    & > span { background: transparent; }
+  }
+
+  /* Image-based glyphs carry a baked-in blue. Paint their silhouettes with the current accent. */
+  :root {
+    --twb-icon-like: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M2 10h4v12H2zm6 12V10l6-8c2 0 3 2 2 5l-1 3h5c2 0 3 1 2 4l-2 6c-.4 1.4-1 2-3 2z'/%3E%3C/svg%3E");
+    --twb-icon-award: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Ccircle cx='10' cy='7' r='5' fill='none' stroke='black' stroke-width='2.5'/%3E%3Cpath d='m6 12 3 1-1 6-2-2-2 1zm8 0 2 6-2-1-2 2-1-6z'/%3E%3C/svg%3E");
+    --twb-icon-mail: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 16'%3E%3Cpath d='M1 2h18l-9 6zm0 2 9 6 9-6v10H1z'/%3E%3C/svg%3E");
+  }
+  .forum_topic_icon img[src$="forum_icon_Unread.png" i] { --twb-glyph: var(--twb-icon-mail); }
+  .reward_btn_icon[src*="award_icon_blue.svg"] { --twb-glyph: var(--twb-icon-award); }
+  .rateUpCount img[src*="icon_rate.png"] { --twb-glyph: var(--twb-icon-like); }
+  :is(.forum_topic_icon img[src$="forum_icon_Unread.png" i], img.reward_btn_icon[src*="award_icon_blue.svg"],
+      .rateUpCount img[src*="icon_rate.png"]) {
+    object-position: -999px -999px;
+    background-color: var(--twb-community-accent-text);
+    mask: var(--twb-glyph) center / contain no-repeat;
+  }
+  .apphub_CardRating.rateUp, .blotter_vote_count {
+    background-image: none;
+    position: relative;
+    &::before {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 14px;
+      height: 14px;
+      background-color: currentColor;
+      mask: var(--twb-icon-like) center / contain no-repeat;
+    }
+  }
+  .W178nE7W-R0- .fY9hFy-ZiKw- .KwOhtU9RR3w-,
+  .OtherEvents_EventCtn .mjoUDFuJ0D8-, .OtherEvents_EventCtn:is(:hover, :focus-visible) .WVCDoL13yGg- ._5IGBtrxnWJ0-,
+  .wu5bVGwl0TE- ._5q65CKymFcE-, .OobKWZLrT2Q-, .zoD9wRMnlzg-,
+  .rateUpCount, .forum_topic_award_count, .review_award_ctn_hover .review_award_count,
+  ._3csl-MPe-hKuT8hQpOqEG5, .QQy4BCjcpjCfAvTKAqBq3,
+  ._3bWTO29arCCJ6PBGRZ7fRy ._2WwG2r8yZuu2EMJgFTQZp8 .Udzrpqr8534T5DvVZveNP {
+    color: var(--twb-community-accent-text);
+  }
+
+  .zoD9wRMnlzg- > svg, .OobKWZLrT2Q- .kg-spn-7ESc-, .LQdMT5i8LTs-.Es2eMo59RY8- svg {
+    fill: var(--twb-community-accent-text);
+  }
+  .DialogDropDown_Arrow .SVGIcon_DownArrowContextMenu { fill: var(--twb-active-accent); }
+
+  /* The embedded Community feed and Store search use their own DOM. */
+  #blotter_page :is(.blotter_page_title, .friend_activity_header) h1,
+  :is(#blotter_page .blotter_page_title, #blotter_page .friend_activity_header):is(h1, h2) {
+    color: var(--twb-active-accent);
+  }
+
+  #blotter_page .blotter_status_entry :is(
+    .btn_blue_white_innerfade, .btn_blue_white_innerfade > span,
+    .btn_blue_steamui, .btn_blue_steamui > span,
+    #blotter_appselect, #blotter_appselect > :is(a, button, span),
+    :is(a, button, select)[id^="blotter_appselect"], :is(a, button)[onclick*="AppSelect" i]
+  ) {
+    background-image: linear-gradient(to bottom,
+      color-mix(in srgb, var(--twb-active-accent) 46%, #252a32),
+      color-mix(in srgb, var(--twb-active-accent) 24%, #252a32)
+    );
+  }
+
+  :is([data-featuretarget="store-menu-v7"], .WCG-2-OYepA-) form[role="search"] button[type="submit"] {
+    background-color: var(--twb-active-accent);
+  }
+
+  :is([data-featuretarget="store-menu-v7"], .WCG-2-OYepA-) form[role="search"] button[type="submit"]:is(:hover, :focus-visible) {
+    background-color: var(--twb-accent-hover);
+  }
+
+  /* The server-rendered cart uses its own page shell and two checkout actions. */
+  .WCG-2-OYepA- [role="navigation"] a:is(.iXv7KYShgr4-, [href*="/cart/"]),
+  /* Inline checkout and both totals layouts, including builds with renamed classes. */
+  :is(
+    .bJV2ai-gAcA-,
+    :is(.TVsiH2tTSD8-, .i1XZFikuzME-) div:has(> button.ob-nIzzquk8-),
+    a[data-accent-color="dull"][href*="store.steampowered.com/"] + div > div,
+    div:has(> div > img[src*="/images/checkout/computer.png"]) > div:first-child > div:last-child
+  ) > button:enabled:not([aria-disabled="true"], [data-accent-color="dull"]),
+  body:is(.v6, .v7, .v7menu) :is(
+    .iXv7KYShgr4-, .NEUWLuwsNfc-, #store_header_cart_btn, #cart_link,
+    :is(a[href*="store.steampowered.com/cart/"], a[href^="/cart/"], a[href="/cart"]):has(svg),
+    [data-featuretarget="store-menu-v7"] a[href*="/cart/"]
+  ):not(.game_area_purchase_game *, .cart_item *) {
+    --background: var(--twb-active-accent);
+    --hover-background: color-mix(in srgb, var(--twb-active-accent) 82%, #121820);
+    background: var(--twb-active-accent) !important;
+    color: white !important;
+
+    &:is(:hover, :focus-visible) {
+      background: color-mix(in srgb, var(--twb-active-accent) 82%, #121820) !important;
+    }
+  }
+
+  /* The library glyph is black in the Steam sprite. */
+  body:is(.v6, .v7) :is(.home_pagecontent_ctn, .recently_updated_block, .home_page_content) .ds_flag.ds_owned_flag {
+    background-color: color-mix(in srgb, var(--twb-active-accent) 55%, white);
+    color: #101722;
+    text-shadow: none;
+  }
+
+  /* Keep Steam's checkout spacing, arrow and completed-step behaviour. */
+  .cart_tabs_ctn .cart_tab, body.v6 .cart_tab {
+    & :is(.cart_tab_off, .cart_tab_inactive, .cart_tab_on) {
+      font-family: "Motiva Sans", Arial, sans-serif;
+      font-weight: 500;
+      text-shadow: 0 1px 2px #101620;
+    }
+    & .cart_tab_off { color: #d1dae4; }
+    & .cart_tab_inactive { color: #f0f4fa; }
+    & .cart_tab_inactive:is(:hover, .gpfocus) { color: var(--twb-community-reading-accent); }
+    & .cart_tab_on { background-color: var(--twb-active-accent); color: white; }
+    & .cart_tab_left_on {
+      background: var(--twb-active-accent);
+      clip-path: polygon(calc(50% - 9px) 0, calc(50% + 9px) 0, 50% 100%);
+    }
+  }
+
+  body.v6.selectgiftcard {
+    & .giftcard_selectamount { color: #f2f5f9; }
+    & .accountInfoBlock .block_header { background: var(--twb-community-accent-button); }
+    & .accountInfoBlock a, & .giftcard_border .giftcard_style {
+      background: color-mix(in srgb, var(--twb-active-accent) 15%, #202935);
+      color: var(--twb-community-reading-accent) !important;
+    }
+
+    & .giftcard_border:is(:hover, :focus-within) { border-color: var(--twb-active-accent); }
+    & .accountInfoBlock a:is(:hover, :focus-visible),
+    & .giftcard_border:is(:hover, :focus-within) .giftcard_style {
+      background: var(--twb-community-accent-button);
+      color: white !important;
+    }
+  }
+
+  body:has(.addfunds_about) .accountInfoBlock :is(.addfunds_accountBalance .accountLabel, a.addfunds_linkbar) {
+    color: color-mix(in srgb, var(--twb-active-accent) 53%, #f2f5f9);
+  }
+
+  body:has(.addfunds_about) .accountInfoBlock a.addfunds_linkbar:is(:hover, :focus-visible) {
+    color: #f2f5f9;
+    text-decoration: underline;
+  }
+
+  ._16quGbk-i_9yE-tFyyOK8G:not(.BasicUI *)
+    ._25YVDTaClw6Y2COPsU0UaV:not(._16orP4-o053UqiV86mSNVj) > ._1FnTqlsi2_-TJf1d5apoS6,
+  :is(._1OIatPEED_bSmd_CNyMv7C, ._3ns9185LizH61StaAXuAp6):not(.BasicUI *, .GamepadMode *) > ._3Rm36_oeAhvIg6ZYP9l1Jj {
+    background-color: var(--twb-active-accent);
+  }
+
+  .pagecontent.friends > .friends_header_bg,
+  body:has(.F9dQZli7jy8-) .friends_header_bg,
+  .YhgFcZPycbw-:has(> .ErLZ35-FvjE-) > .HRBMC8-sveg- > .Z2hc6V7xIVo-,
+  :is(body:has(.review_list, .review_page_content, .badges_sheet, .badge_gamecard_page,
+      .sectionTab.moderatormessages, .commentthread_area[id^="commentthread_ModeratorMessage_"]), .discussions_page)
+    .profile_small_header_texture {
+    background-image: var(--twb-community-profile-banner);
+  }
+
+  .F9dQZli7jy8-:not(.BasicUI *) {
+    background-color: var(--twb-community-accent-panel);
+    box-shadow: inset 0 -1px var(--twb-community-accent-border);
+  }
+
+  .I23-ez5Pa5c-:not(.BasicUI *) ._6ZwxnMDLZO0-:not(:disabled, [aria-disabled="true"]) {
+    background: linear-gradient(105deg,
+      color-mix(in srgb, var(--twb-friend-copy-accent, var(--twb-active-accent)) 50%, #222935),
+      color-mix(in srgb, var(--twb-friend-copy-accent, var(--twb-active-accent)) 33%, #222935));
+    color: #f5f7fa;
+  }
+
+  .I23-ez5Pa5c-:not(.BasicUI *) ._6ZwxnMDLZO0-:is(:hover, :focus-visible) {
+    --twb-friend-copy-accent: var(--twb-accent-hover);
+  }
+
+  /* The profile games and reviews pages use different tab components. */
+  .ErLZ35-FvjE-:has(> #tabs_baseline.S-B1TA93KxM-) .aMOYGh7hnLQ-.xm0ps8RlGjM-,
+  #mainContents .sharedfiles_tabs_ctn:has(.sectionTab.reviews) .sectionTab.active {
+    border-bottom-color: var(--twb-active-accent);
+  }
+
+  .ErLZ35-FvjE-:has(#tabs_baseline) .e1OlraMtN2w- .GabvDY6z77M-:not(.unlHdc1q06Q-) {
+    color: var(--twb-community-accent-text);
+
+    &:is(:hover, :focus-visible) {
+      color: #f5f7fa;
+      text-decoration: underline;
+    }
+  }
+
+  .review_list .review_box .header .review_award_count {
+    color: var(--twb-community-accent-text);
+  }
+
+  .ErLZ35-FvjE-:not(.GamepadMode *) {
+    & :is(.DXiWPOd9E2A-, .V9dqDDuUJ4o-:not(.Ics2IqhEWRM-)) {
+      background-color: var(--twb-community-accent-panel);
+      box-shadow: inset 0 -1px var(--twb-community-accent-border);
+    }
+
+    & :is(._84blVQ488Xk- .TwgIZkWIANY-, .I4IC0ynMubI-) {
+      --color-progress-bar-foreground: var(--twb-active-accent);
+    }
+
+    & .Ipalm5ENV44-:not(._0XQXm1s6RWA-, .OkFlRZIwL-8-, .j4BO9cYqm-8-) {
+      background-color: var(--twb-active-accent);
+    }
+
+    & .Q3WpK6X3W0o-.MUtWTyVi5os-:not(.OWB8JqlRzmQ-) {
+      --ribbon-color: var(--twb-active-accent);
+      --gradient-from: var(--twb-active-accent);
+      --gradient-to: color-mix(in srgb, var(--twb-active-accent) 60%, #24303d);
+    }
+
+    /* Stacked base-game awards use explicit SVG color attributes. */
+    & .wKon1cA51M4- .baoabtDhz7Y-:not(.OWB8JqlRzmQ-) {
+      & [fill="#1a9fff" i] {
+        fill: var(--twb-active-accent);
+      }
+
+      & stop[stop-color="#1a9fff" i] {
+        stop-color: var(--twb-active-accent);
+      }
+
+      & stop[stop-color="#1465cf" i] {
+        stop-color: color-mix(in srgb, var(--twb-active-accent) 60%, #24303d);
+      }
+    }
+  }
+
+  /* Wishlist filters and tags share the accent with the Store search. */
+  .jGMVnjZbmZM-:not(.GamepadMode *, .gamepadui *) {
+    & :is(.DFhzzTUhoEs- .ne-yAo3NTUE-, .IShbIXSFzbI- h3) {
+      color: var(--twb-community-accent-text);
+    }
+
+    & ._8SeGvT1Jess- button:is(.pGjJvIOjeeU-, :focus-visible),
+    & .PE-3oq-yIvg- .U3ndjc3qoW8-.-bFWpSZUw-0- {
+      color: #f5f7fa;
+      background-color: var(--twb-community-accent-panel-hover);
+      box-shadow: inset 0 -1px var(--twb-community-accent-border);
+    }
+
+    & .IShbIXSFzbI- input:is([type="radio"], [type="checkbox"], [type="range"]) {
+      accent-color: var(--twb-active-accent);
+    }
+  }
+
+  /* Community discussions, including the search and individual topic lists. */
+  @scope (:is(.discussions_page, .apphub_Discussion_Content, .grouppage_content_area:has(.forum_topic)):not(.GamepadMode *)) {
+    h2:has(+ .steam_discussions_intro),
+    .discussion_tab_content_area h2,
+    .discussions_view_more_link a,
+    .discussions_view_more_link a:hover,
+    .subforum_radio_name,
+    select.subforum_select_control {
+      color: var(--twb-community-accent-text);
+    }
+
+    .discussions_header {
+      border-bottom-color: var(--twb-community-accent-border);
+    }
+
+    .forum_topic.selected_for_bulk {
+      border-color: var(--twb-community-accent-border);
+    }
+
+    .discussions_header .group_tab:is(.active, :hover, :focus-visible) {
+      background: var(--twb-community-accent-button);
+      color: #f5f7fa;
+    }
+
+    .discussionSearchTextContainer {
+      background-image: none;
+
+      &::before {
+        /* Keep the end cap that surrounds the submit icon. */
+        inset-inline: 0 -40px;
+        width: auto;
+        background: var(--twb-community-accent-panel);
+        border-radius: 3px;
+        box-shadow: inset 0 0 0 1px var(--twb-community-accent-border);
+      }
+
+      &:focus-within::before {
+        box-shadow: inset 0 0 0 2px var(--twb-active-accent);
+      }
+    }
+
+    input.discussionSearchText::placeholder {
+      color: #c3cdd8;
+    }
+
+    .discussionSearchTextSubmitImg {
+      filter: grayscale(1);
+    }
+
+    :is(.discussions_forum_row, a.recent_game_discussion) {
+      background-color: color-mix(in srgb, var(--twb-active-accent) 8%, var(--twb-web-reading, #1b222c));
+
+      &:is(:hover, :focus-visible, :focus-within) {
+        background-color: color-mix(in srgb, var(--twb-active-accent) 15%, var(--twb-web-card-hover, #1b222c));
+      }
+    }
+
+    .forum_topic:not(.failed_content_check, .needs_content_check, .deleted, .moved) {
+      background-color: color-mix(in srgb, var(--twb-active-accent) 6%, var(--twb-web-reading, #1b222c));
+
+      &:is(:hover, :focus-visible, :focus-within) {
+        background-color: color-mix(in srgb, var(--twb-active-accent) 13%, var(--twb-web-card-hover, #1b222c));
+      }
+
+      & :is(.forum_topic_op, .forum_topic_lastpost) {
+        color: var(--twb-community-reading-accent);
+      }
+    }
+
+    :is(.recent_game_discussions_unread_indicator, .discussions_forumlist_icon, .forum_topic_icon):has(> img[src*="/forum_topicicon_unread.png"]) {
+      position: relative;
+
+      & > img[src*="/forum_topicicon_unread.png"] {
+        filter: grayscale(1);
+        opacity: .75;
+      }
+
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 50% auto auto 50%;
+        width: 16px;
+        height: 17px;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+        background: var(--twb-community-accent-text);
+        mask: url("https://community.fastly.steamstatic.com/public/images/skin_1/forum_topicicon_unread.png") center / contain no-repeat;
+      }
+    }
+  }
+
+  /* Hub navigation, filters and actions used by multiple game tabs. */
+  .apphub_sectionTabs a.apphub_sectionTab.active,
+  .apphub_HomeHeaderContent .apphub_responsive_tab .responsive_tab_control {
+    border-bottom-color: var(--twb-active-accent);
+  }
+
+  .forum_topic_tooltip,
+  #workshop_item_hover .hover_box {
+    --twb-forum-tooltip-surface: color-mix(in srgb, var(--twb-active-accent) 12%, rgba(24, 31, 42, .94));
+    border-color: var(--twb-community-accent-border);
+  }
+
+  .discussions_page .post_searchresult .searchresult_forum_link,
+  .apphub_Discussion_Content .rightbox .weblink a[href*="/posthistory"],
+  .apphub_Discussion_Content .forum_topic_mini .forum_topic_name a:is(:hover, :focus-visible),
+  body:has(.guideTop, .guide.subSections) :is(.subSectionTitle, .workshopTagsTitle, .stats_table td:first-child),
+  #GuideTableOfContents .guideSubSectionSelectionLink a:is(:hover, :focus-visible) {
+    color: var(--twb-community-reading-accent);
+  }
+
+  .discussions_page .post_searchresult .forum_topic_link:is(:hover, :focus-visible),
+  .apphub_Discussion_Content .rightbox .weblink a[href*="/posthistory"]:is(:hover, :focus-visible) {
+    color: #f5f7fa;
+    text-decoration: underline;
+  }
+
+  /* Workshop home uses React buttons instead of the legacy section tabs. */
+  ._0ohcyeFEL5c- .XjBGa3VUFr8- .xGjiYBznm-U-[role="button"] {
+    border-bottom: 3px solid transparent;
+    &:is(:hover, :focus-visible) { border-bottom-color: var(--twb-community-accent-border); }
+    &.GL-WxjUbwGc- { border-bottom-color: var(--twb-active-accent); color: white; }
+  }
+
+  .rightbox.forum_list > .content {
+    padding-inline: 0;
+    & .rightbox_list_header { padding-inline: 9px 4px; }
+  }
+
+  :is(.forum_list, .rightbox) .rightbox_list_option:has(.forum_list_name) {
+    height: 40px;
+    line-height: 40px;
+    & :is(.forum_list_name a, .forum_list_postcount) { font-weight: 400; }
+    &:not(.selected):is(:hover, :focus-within) { background: var(--twb-community-accent-panel); }
+    & .forum_list_name { padding-inline-start: 9px; }
+    & .forum_list_postcount { margin-inline-start: 8px; }
+    &.selected {
+      background: var(--twb-community-accent-panel-hover);
+      box-shadow: inset 2px 0 var(--twb-active-accent);
+      border-radius: 0;
+      & .rightbox_list_selection_background { display: none; }
+    }
+  }
+
+  /* Repaint the selection within the row. Stock extends its image into the gutter. */
+  :is(.apphub_Discussion_Content, .discussions_page, .apphub_Guides, #GuideTableOfContents, #mainContents_sharedfiles, #ig_bottom)
+    :is(.rightbox_list_option, .browseOption) {
+    &.selected .rightbox_list_selection_background {
+      background: var(--twb-community-accent-panel-hover);
+      box-shadow: inset 2px 0 var(--twb-active-accent);
+      inset-inline: 0;
+      width: auto;
+      height: 100%;
+    }
+
+    &:not(.selected):is(:hover, :focus-within) {
+      background: var(--twb-community-accent-panel);
+    }
+  }
+
+  :is(.apphub_sectionTabs a.apphub_sectionTab, .sharedfiles_tabs_ctn a.sectionTab):is(:hover, :focus-visible) {
+    color: white;
+    border-bottom-color: var(--twb-community-accent-border);
+    --twb-workshop-tab-indicator: var(--twb-community-accent-border);
+    opacity: 1;
+  }
+
+  :is(.apphub_sectionTabs a.apphub_sectionTab, .sharedfiles_tabs_ctn a.sectionTab).active:is(:hover, :focus-visible) {
+    border-bottom-color: var(--twb-active-accent);
+  }
+
+  #mainContents_sharedfiles .browseOption:is(:hover, :focus-within) a,
+  #mainContents_sharedfiles :is(.authorSection, .toolsRightSectionHolder) a:any-link:is(:hover, :focus-visible) {
+    color: white;
+  }
+
+  #mainContents_sharedfiles #rightContents .current_player_workshop_title,
+  #mainContents_sharedfiles #rightContents .current_player_workshop_title :is(a, span),
+  #ig_bottom :is(.toolsRightSectionHolder .stats_table a, .stats_table .statsLink),
+  #group_tab_content_overview :is(.group_content_header a, .group_overview_announcement a.large_title, a.readmore_link) {
+    color: var(--twb-community-accent-text);
+  }
+
+  #group_tab_content_overview :is(.group_content_header a, .group_overview_announcement a.large_title, a.readmore_link):is(:hover, :focus-visible) {
+    color: white;
+  }
+
+  .group_tabs .responsive_hidden { border-bottom-color: var(--twb-community-accent-border); }
+
+  .group_tabs .group_tab:is(.active, :hover, :focus-visible) {
+    color: white;
+    background: var(--twb-community-accent-button);
+  }
+
+  #group_tab_content_overview .joinchat_bg .joinchat_button,
+  #ig_bottom :is(.change_log_controls a, .changeLogCtn .change_log_edit a) {
+    border-radius: 3px;
+    color: var(--twb-community-accent-text) !important;
+    background: var(--twb-community-accent-panel);
+
+    & > span { color: inherit; background: transparent; }
+  }
+
+  #group_tab_content_overview .joinchat_bg:is(:hover, :focus-within) .joinchat_button,
+  #ig_bottom :is(.change_log_controls a, .changeLogCtn .change_log_edit a):is(:hover, :focus-visible) {
+    background: var(--twb-community-accent-button);
+    color: white !important;
+  }
+
+  #mainContents_sharedfiles #rightContents a:is(:hover, :focus-visible) .current_player_workshop_title,
+  #mainContents_sharedfiles #rightContents .current_player_workshop_title a:is(:hover, :focus-visible),
+  #mainContents_sharedfiles :is(.followStat, .followStatName, .authorName, .toolsRightSectionHolder .rightSectionTitle) {
+    color: var(--twb-community-reading-accent);
+  }
+
+  #ig_bottom .stats_table tr > td:first-child { color: var(--twb-community-accent-text); }
+
+  .sharedfiles_tabs_ctn a.sectionTab.active {
+    --twb-workshop-tab-indicator: var(--twb-active-accent);
+  }
+
+  .sharedfiles_tabs_ctn a.sectionTab.active,
+  #ig_bottom .commentTabs {
+    border-bottom-color: var(--twb-active-accent);
+  }
+
+  #ig_bottom .commentTabs .commentsTab:is(.active, :hover, :focus-visible) {
+    color: white;
+    background: var(--twb-community-accent-button);
+  }
+
+  :is(#mainContents_sharedfiles, #ig_bottom:has(.workshopItemDetailsHeader)) {
+    & input:is([type="checkbox"], [type="radio"]):enabled { accent-color: var(--twb-active-accent); }
+
+    & :is(h2.stats, .changelog.headline, .detailsStatNumChangeNotes, .followStat, .smallText,
+        .workshopBrowsePagingControls .active, .workshopItemApp a:is(:hover, :focus-visible)) {
+      color: var(--twb-community-accent-text);
+    }
+  }
+
+  /* Legacy paging uses different classes for arrows, numbers and the current page. */
+  :is(.workshopBrowsePaging, .commentthread_paging, .forum_paging, .inventory_pagecontrols, .pageLinks,
+      .discussion_search_pagingcontrols, .recommendation_paging_bar, .market_paging_controls) {
+    & :is(.pagebtn, .pagelink, .commentthread_pagelink, .forum_paging_pagelink, .forum_paging_pagebtn,
+        .discussion_search_paging_pagelink, .market_paging_pagelink):not(.disabled, :disabled, [aria-disabled="true"]):is(:hover, :focus-visible),
+    & :is(.page_current, .pagelink.active, .commentthread_pagelink.active, .forum_paging_pagelink.active,
+        .discussion_search_paging_pagelink.active, .market_paging_pagelink.active) {
+      background: var(--twb-community-accent-button);
+      color: white;
+      text-decoration: none;
+    }
+  }
+
+  body.inventory_page :is(#inventory_more_dselect_container, #responsive_inventory_select_dselect_container, #contextselect_dselect_container) {
+    & .trigger { color: var(--twb-community-accent-text); }
+  }
+
+  html:not(.GamepadMode) .dselect_container .dropcontainer ul li a:is(:hover, :focus-visible, .highlighted_selection),
+  .ugc_options:hover > div, .ugc_options_tooltip > .option:is(:hover, :focus-visible) {
+    color: white;
+    background: var(--twb-community-accent-button);
+  }
+
+  .responsive_tab_ctn.sharedfiles_responsive_tab .responsive_tab_control {
+    background: var(--twb-community-accent-panel);
+    border-color: var(--twb-community-accent-border);
+  }
+
+  body.inventory_page .games_list_tab:is(.active, :hover, :focus-visible) {
+    box-shadow: inset 0 -2px var(--twb-community-accent-border);
+    background-color: var(--twb-community-accent-panel-hover);
+  }
+
+  .sharedfiles_item_page_header .breadcrumbs a:is(:hover, :focus-visible),
+  #ig_bottom :is(.workshopTagsTitle, .game_area_purchase_game h1 > span:first-child) {
+    color: var(--twb-community-accent-text);
+  }
+
+  :not(.BasicUI, .GamepadMode) :is(._2sYIghGVXJr6tsQVvcryy8, ._1J21tLst5SEhBPkVRT53UV):not(.BasicUI *, .GamepadMode *) {
+    &._2sYIghGVXJr6tsQVvcryy8:is(:hover, :focus-visible, .sXMOsx8OIRalBMxO9yFY5, ._1dcGFHhye9BeEOg7CkFNQG) {
+      background: var(--twb-community-accent-button);
+    }
+
+    &._2sYIghGVXJr6tsQVvcryy8:is(._1dcGFHhye9BeEOg7CkFNQG, ._2iS5rrpqHApjSzVZBrJuab, ._3zHMJ5G47DFRWd_Mld_lU2) {
+      border-color: var(--twb-community-accent-border);
+    }
+
+    &._1J21tLst5SEhBPkVRT53UV {
+      color: #edf2f7;
+      & div { background: var(--twb-community-accent-button); }
+    }
+  }
+
+  .B-vCdL38RiJlhfSRgZv78 ._3OSZu24hLN7YKjqGi7I2Xp:not(.BasicUI *, .GamepadMode *) {
+    background: var(--twb-community-accent-button);
+    color: white;
+  }
+
+  :is(#app_reviews_hash, .app_reviews_area, body.v6.app) .review_box .control_block :is(.btnv6_grey_black, .btn_grey_grey, .btn_grey_black):not(.btn_disabled, :disabled, [aria-disabled="true"]) {
+    color: var(--twb-community-accent-text);
+    background: var(--twb-community-accent-panel);
+
+    &:is(:hover, :focus-visible, .active, .btn_active) {
+      color: white;
+      background: var(--twb-community-accent-button);
+    }
+  }
+
+  .apphub_HubDivider {
+    background: linear-gradient(to right, var(--twb-community-accent-border), transparent);
+  }
+
+  .apphub_HeaderBottomBG {
+    background-image: none;
+  }
+
+  :is(.apphub_SectionFilterLabel, .apphub_MostPopularLink, .apphub_CardRating.rateUp, .guides_home_section_title),
+  .apphub_Guides .workshopItemCollection .workshopItemAuthorName {
+    color: var(--twb-community-accent-text);
+  }
+
+  .apphub_SectionFilter :is(.filterselect, .filterrating, .filterlanguage),
+  .apphub_Guides .guide_home_category_selection {
+    color: var(--twb-community-accent-text);
+    background: var(--twb-community-accent-panel);
+    border-color: var(--twb-community-accent-border);
+
+    &:is(:hover, :focus-within) {
+      color: #f5f7fa;
+      background: var(--twb-community-accent-panel-hover);
+      border-color: var(--twb-community-accent-border);
+    }
+  }
+
+  .apphub_SectionFilter :is(.filterselect_options, .filterrating_options, .filterlanguage_options) {
+    background-color: color-mix(in srgb, var(--twb-active-accent) 22%, #232b37);
+  }
+
+  .apphub_Card.interactable:is(:hover, :focus-within),
+  .apphub_Discussion_Content .forumtopic_comments .commentthread_comment.permlinked {
+    border-color: var(--twb-community-accent-border);
+  }
+
+  .apphub_Discussion_Content .forumtopic_comments .commentthread_answer_bar {
+    background: var(--twb-community-accent-button);
+  }
+
+  .forum_paging .forum_paging_controls :is(.forum_paging_pagelink, .commentthread_pagelink).active {
+    background: var(--twb-community-accent-button);
+    color: white;
+  }
+
+  .apphub_Discussion_Content .forumtopic_comments .commentthread_comment.permlinked .forum_comment_permlink a {
+    color: var(--twb-community-accent-text);
+  }
+
+  :is(.apphub_HomeHeader, .apphub_HomeHeaderContent, .apphub_SectionFilter, .apphub_Discussion_Content,
+    .apphub_Guides, .review_page_content, .guideTop)
+    :is(.btnv6_blue_hoverfade, .btnv6_blue_blue_innerfade, .btn_darkblue_white_innerfade, .btn_grey_black):not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]) {
+    background: var(--twb-community-accent-panel);
+    color: var(--twb-community-accent-text) !important;
+
+    & > span {
+      background: transparent;
+    }
+
+    &:is(:hover, :focus-visible) {
+      background: var(--twb-community-accent-button);
+      color: #f5f7fa !important;
+    }
+  }
+
+  :is(.apphub_CardRatingButtons, .review_page_content .review_rate_bar, .workshopItemControls, .mediaSidebar, .commentthread_area, #blotter_page .blotter_control_container)
+    .btn_grey_grey:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]):is(:hover, :focus-visible) {
+    background: var(--twb-community-accent-button);
+    color: #f5f7fa !important;
+  }
+
+  body:has(.apphub_sectionTabs) #modalContent.modal_frame,
+  #modalContent.modal_frame:has(#modalContentFrameContainer) {
+    border-color: var(--twb-community-accent-border);
+
+    & #modalContentTitleBar {
+      background: var(--twb-community-accent-button);
+    }
+  }
+
+  .apphub_Guides :is(#AppHubSearch, .AppHubSearch) .searchTextContainer {
+    background: color-mix(in srgb, var(--twb-active-accent) 15%, rgba(27, 34, 44, .76));
+    box-shadow: inset 0 0 0 1px var(--twb-community-accent-border);
+    border-radius: 3px;
+
+    &:focus-within {
+      box-shadow: inset 0 0 0 2px var(--twb-active-accent);
+    }
+
+    & .searchTextSubmitImg {
+      filter: grayscale(1);
+    }
+
+    & input.searchText:focus {
+      border-color: var(--twb-active-accent);
+    }
+  }
+
+  #ig_bottom.mediaBody :is(#modalMediaRightScroll, .mediaSidebar) :is(.mediaTitle, .modalFullItemLink, .rateUpCount, .numRatings) {
+    color: var(--twb-community-reading-accent);
+  }
+
+  :is(#ig_bottom :is(#modalMediaRightScroll, .mediaSidebar), .workshopItemControls)
+    :is(.general_btn, .modalFullItemLink):not(:disabled, .disabled, .btn_disabled, [aria-disabled="true"]):is(:hover, :focus-visible, .toggled) {
+    background-color: var(--twb-community-accent-panel-hover);
+    color: #f5f7fa;
+  }
+
+  .commentthread_area
+    .commentthread_subscribe_ctn.checked:not(.waiting) .commentthread_subscribe_check {
+    background-image: none;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset-block-start: 1px;
+      inset-inline-start: 5px;
+      width: 4px;
+      height: 8px;
+      border: solid var(--twb-accent-hover);
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+    }
+  }
+
+  @scope (body:has(.sectionTab.moderatormessages, .commentthread_area[id^="commentthread_ModeratorMessage_"])) {
+    .sharedfiles_tabs_ctn a.sectionTab.active {
+      border-bottom-color: var(--twb-active-accent);
+    }
+
+    #mainContents :is(.body_content_box h2, .notification_paging_pagelink.active, .user_bans_page h2),
+    .commentnotification.unread:not(.deleted) .commentnotification_title {
+      color: var(--twb-community-reading-accent);
+    }
+
+    #mainContents .commentnotification:not(.deleted):is(:hover, :focus-within, .unread) {
+      background: color-mix(in srgb, var(--twb-active-accent) 16%, rgba(27, 34, 44, .78));
+    }
+
+    #rightContents .btn_grey_white_innerfade:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]):is(:hover, :focus-visible) {
+      background: var(--twb-community-accent-button);
+      color: #f5f7fa !important;
+
+      & > span {
+        background: transparent;
+      }
+    }
+  }
+
+  .commentthread_area
+    .commentthread_entry_submitlink .btn_green_white_innerfade:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]):is(:hover, :focus-visible) {
+    background: var(--twb-community-accent-button);
+    color: #f5f7fa !important;
+
+    & > span {
+      background: transparent;
+    }
+  }
+
+  html.client.DesktopUI body:has(.apphub_sectionTabs) div#footer.compact .footer_content
+    #footerText a:is(:hover, :focus-visible) {
+    color: var(--twb-community-reading-accent);
+    text-decoration: underline;
+  }
+
+  #wizard_contents {
+    & :is(.help_page_title, .help_highlight_text, .help_header_link:hover) {
+      color: var(--twb-community-accent-text);
+    }
+
+    & .help_app_header_divider {
+      background-color: var(--twb-community-accent-border);
+    }
+
+    & .help_wizard_button:not(.help_wizard_button_highpri, .disabled, .nohover):is(:hover, :focus-visible, .opened) {
+      background-color: var(--twb-community-accent-panel-hover);
+      border-color: var(--twb-community-accent-border);
+    }
+  }
+
+  /* Friends, blocked users, moderators, subscriptions and groups share this shell. */
+  .pagecontent.friends:not(.GamepadMode *) {
+    & .friends_nav h4 {
+      color: var(--twb-community-accent-text);
+    }
+
+    & .friends_nav > a.active {
+      background: var(--twb-community-accent-panel);
+    }
+
+    & :is(.profile_friends, .profile_groups).title_bar {
+      background-color: var(--twb-community-accent-panel);
+      box-shadow: inset 0 -1px var(--twb-community-accent-border);
+    }
+
+    & .manage_friends_panel {
+      box-shadow: inset 0 0 0 1px var(--twb-community-accent-border);
+    }
+
+    & .friends_content :is(.friends_search_text_box, .groups_search_text_box):is(:hover, :focus-visible) {
+      border-color: var(--twb-community-accent-border);
+    }
+
+    & .friends_content :is(.btnv6_blue_hoverfade, .btnv6_lightblue_blue):not(.btn_disabled):not(:disabled):not([aria-disabled="true"]) {
+      background: var(--twb-community-accent-panel);
+      color: var(--twb-community-accent-text) !important;
+
+      &:is(:hover, :focus-visible, .active, .btn_active) {
+        background: var(--twb-community-accent-button);
+        color: #f5f7fa !important;
+      }
+    }
+
+    & #add_friends_button:not(.btn_disabled, :disabled, [aria-disabled="true"]) {
+      background: var(--twb-community-accent-button);
+      color: #f5f7fa !important;
+
+      & > span {
+        background: transparent;
+      }
+
+      &:is(:hover, :focus-visible) {
+        background: var(--twb-community-accent-panel-hover);
+      }
+    }
+  }
+
+  .community_search_container:not(.GamepadMode *) > h2 {
+    color: var(--twb-community-accent-text);
+  }
+
+  .community_search_container:not(.GamepadMode *) #search_text_box.community_search_text_box {
+    background: var(--twb-community-accent-panel);
+    border-color: var(--twb-community-accent-border);
+    color: #f5f7fa;
+    box-shadow: 0 0 24px color-mix(in srgb, var(--twb-active-accent) 17%, transparent);
+  }
+
+  form[name="groupCreateForm"]:not(.GamepadMode *) {
+    & :is(#groupName, #abbreviation, #groupLink) {
+      border-color: var(--twb-community-accent-border);
+    }
+
+    & #bIsPublicTrue {
+      accent-color: var(--twb-active-accent);
+    }
+
+    & .btn_darkblue_white_innerfade:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]) {
+      background: var(--twb-community-accent-button);
+      color: #f5f7fa !important;
+
+      & > span {
+        background: transparent;
+      }
+
+      &:is(:hover, :focus-visible) {
+        background: var(--twb-community-accent-panel-hover);
+      }
+    }
+  }
+
+  .community_search_container #search_text_box.community_search_text_box,
+  .pagecontent.friends .friends_content :is(.friends_search_text_box, .groups_search_text_box),
+  form[name="groupCreateForm"] :is(#groupName, #abbreviation, #groupLink),
+  .ErLZ35-FvjE- :is(.BuguuDRxadQ- input, .qaT2YvwApZE- .WnfjYSyvqNI-),
+  .jGMVnjZbmZM- .DFhzzTUhoEs- :is(.QoJP0e0vzFA-, .PzuczM6OUSY-) {
+    &:focus-visible:not(.GamepadMode *) {
+      outline: 2px solid var(--twb-active-accent);
+      outline-offset: 1px;
+    }
+  }
+
+  /* Badge progress, drop information and trading-card actions. */
+  @scope (body:has(.badges_sheet, .badge_gamecard_page):not(.GamepadMode *)) {
+    .profile_badges_header_title,
+    .badge_progress_info .progress_info_bold,
+    .badge_title_stats .progress_info_bold {
+      color: var(--twb-community-accent-text);
+    }
+
+    .profile_xp_block_remaining_bar_progress {
+      background: var(--twb-active-accent);
+    }
+
+    .badge_row.is_link:is(:hover, :focus-within) {
+      border-color: var(--twb-community-accent-border);
+    }
+
+    .badge_details_set_favorite .btn_grey_black:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]) {
+      background: var(--twb-community-accent-panel);
+      color: var(--twb-community-accent-text) !important;
+    }
+
+    .btn_grey_grey:not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]):is(:hover, :focus-visible),
+    .badge_details_set_favorite .btn_grey_black:is(:hover, :focus-visible):not(.btn_disabled):not(:disabled):not(.btn_active):not(.active):not([aria-disabled="true"]) {
+      background: var(--twb-community-accent-button);
+      color: #f5f7fa !important;
+    }
+  }
+}

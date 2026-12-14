@@ -1,0 +1,266 @@
+/* Desktop AppDetailsMain, achievements and the Library's news reader. */
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  @scope (:is(._2Nq6ov7A1hGcHXVOXNt_OE, ._3wZikWklEMl4xapKRF27D_, ._3CJsgSK-y815Zeoe6bz6dh, ._16UwVLURfp17WKygFu3nX6):not(.BasicUI *, .GamepadMode *)) {
+    :scope {
+      --twb-game-accent-text: color-mix(in srgb, var(--twb-active-accent, #1a9fff) 40%, #f3f6fa);
+      --twb-game-accent-fill: color-mix(in srgb, var(--twb-active-accent, #1a9fff) 30%, rgba(26, 34, 46, .58));
+      --twb-game-card: rgba(32, 40, 53, .30);
+      --twb-game-card-hover: rgba(32, 40, 53, .54);
+      --twb-game-radius: 4px;
+      --twb-game-detail-surface: #161d26;
+      --twb-game-card-border: rgba(160, 179, 200, .28);
+      --twb-game-card-blur: blur(12px);
+    }
+
+    :scope:is(.LowPerfMode, .LowPerfMode *) {
+      --twb-game-card-blur: none;
+    }
+
+    /* Fade the artwork and its reflected copy before the glass layer ends. */
+    @media (prefers-reduced-transparency: no-preference) {
+      ._2OOzYVWIHaKXm6_7sscT9i .Jbe--NUNw7sxbxGsMSjVa {
+        mask-image: linear-gradient(black 38%, transparent 94%);
+        pointer-events: none;
+      }
+
+      ._1IX7FPSY9Jb82KhBVBSkZa > .QlR9EFwTdUNm_J5vx54_Z {
+        position: relative;
+        mask-image: linear-gradient(black 64%, transparent 98%);
+
+        &::after {
+          content: "";
+          position: absolute;
+          inset: 62% 0 0;
+          pointer-events: none;
+          backdrop-filter: var(--twb-game-card-blur);
+          mask-image: linear-gradient(transparent, black 74%);
+        }
+      }
+
+      /* The mirrored image starts below the hero and scrolls at half speed.
+         Fade both ends so its leading edge never cuts across the feed. */
+      ._1IX7FPSY9Jb82KhBVBSkZa > .HNbe3eZf6H7dtJ042x1vM._3_IUVzR9tpG_JKEjhwXEAb {
+        height: 125%;
+        mask-image: linear-gradient(to top, transparent 2%, rgba(0, 0, 0, .15) 8%,
+          rgba(0, 0, 0, .72) 21%, transparent 92%);
+        filter: saturate(1.4) var(--twb-reflection-blur, blur(10px));
+      }
+
+      :scope:is(.LowPerfMode, .LowPerfMode *) {
+        --twb-reflection-blur: blur(0px);
+      }
+    }
+
+    /* The Library community feed paints its header and cards separately. */
+    .A6G1leLXs7Vqw45hoXg-l ._2lNdDLgjQdeBXmMlPO8lvq {
+      background: linear-gradient(to bottom, var(--twb-game-accent-fill), transparent 80%);
+      box-shadow: inset 0 1px var(--twb-active-accent);
+    }
+
+    .A6G1leLXs7Vqw45hoXg-l ._3lh8aaHNMcFvupuNhQDfFt ._1GfHtX6GRZ_5BukahmkQp4 {
+      background-color: var(--twb-game-accent-fill);
+      outline: 1px solid var(--twb-game-card-border);
+
+      & .NlL1tQGqhUyRhv6p9zwTZ {
+        color: var(--twb-game-accent-text);
+      }
+    }
+
+    /* Favorite, family copy picker, status links and review actions. */
+    ._3qDWQGB0rtwM3qpXTb11Q-._21hXW2oDD7zvNsoOaW7Yob._2WaHZuAetbqENmqDthu3nl svg path,
+    ._3qDWQGB0rtwM3qpXTb11Q-._2WaHZuAetbqENmqDthu3nl.Focusable:focus svg path {
+      fill: var(--twb-active-accent);
+      stroke: var(--twb-active-accent);
+    }
+
+    :is(.z8GYwNt_nbBZrf7OVjs-s, .IPyS4NVb7QjBlTALA_8U8) ._2g3Gley034M1ZGhcq005s,
+    ._1dg8hJMsAYISbeQUxcCJcv ._1YqJbKvmcYmfIDhCmNIQ5q,
+    .EBONu_uCm3zQBGW8ummvk .-UDX6ShtQOM9i1OUI_bvs,
+    ._2SAb6geDpe6toA1GaP0GjH ._2aeAnRfwltWfd9Hb9M_1uE .qX4kNo6O0M-mYntdErKSJ {
+      color: var(--twb-game-accent-text);
+    }
+
+    ._2SAb6geDpe6toA1GaP0GjH :is(._35_OgqfHHZfSzTYfv367K6, ._1kCN0pAntrcGCSmcc-vYdk)
+      :is(._2Jkk-4RGWzhce22lSnA9Em, ._14twsfFmb2daghAWWJgFRG) {
+      color: inherit;
+      fill: currentColor;
+    }
+
+    ._2SAb6geDpe6toA1GaP0GjH :is(._2Jkk-4RGWzhce22lSnA9Em, ._14twsfFmb2daghAWWJgFRG)
+      :is(path, polygon):not([fill="none"]) {
+      fill: currentColor;
+    }
+
+    ._2SAb6geDpe6toA1GaP0GjH :is(._35_OgqfHHZfSzTYfv367K6, ._1kCN0pAntrcGCSmcc-vYdk):not(:disabled, [aria-disabled="true"]) {
+      background: var(--twb-game-accent-fill);
+      color: var(--twb-game-accent-text);
+
+      &:is(:hover, :focus-visible, .Z3L6KGVxi4ZjGUzbYUjBC) {
+        background: color-mix(in srgb, var(--twb-active-accent) 46%, #263140);
+        color: #f7f9fc;
+      }
+    }
+
+    .Fur8xECXK4OVuhm8aWu3K:not(._3aFdgQ9lDxMcHD4YtT0Weq) {
+      --achievement-progress-bar-foreground: var(--twb-active-accent);
+    }
+
+    /* Segmented achievement bars distinguish owned progress, DLC and unavailable segments. */
+    ._3WOeX9PHv29FSw4EKlG77h:not(._2enJwIutXoVwW16Bbu6S6O, ._2E98Z2axaJzx4rToEJq4nU, ._3eZH1oNlB2EnSOcHMJqoiL) {
+      background-color: var(--twb-active-accent);
+    }
+
+    /* The desktop play bar uses this blue skin for installation and other download actions. */
+    ._1FnJ6dPuknQFQ2RTpKTI16:not(._1Pb6PMh_3L5p5NzuUz0Pp9, ._3cI5TXsFX3bvpR-7EBOtxq)
+      > ._2AzIX5kl9k6JnxLfR5H4kX:is(._3ydigb6zZAjJ0JCDgHwSYA, ._2q-gZ3XJzlvSGHSF-GvSmi):not(._5lnmCISpZMdUu3aKmQWPL, :disabled, [aria-disabled="true"]) {
+      background: var(--twb-community-accent-button);
+      color: #f5f7fa;
+
+      & svg { color: inherit; fill: currentColor; }
+
+      &:is(:hover, :focus-visible) {
+        background: color-mix(in srgb, var(--twb-active-accent) 62%, #263140);
+        box-shadow: inset 0 0 0 1px var(--twb-community-accent-border);
+      }
+    }
+
+    /* The album download and play actions share this primary button. */
+    button.DialogButton.Primary._2TWHMJvrhtyyuTse9Rqwps:enabled:not(.Disabled, [aria-disabled="true"]) {
+      --twb-album-button-accent: var(--twb-active-accent);
+      background: linear-gradient(105deg,
+        color-mix(in srgb, var(--twb-album-button-accent) 49%, #263140),
+        color-mix(in srgb, var(--twb-album-button-accent) 28%, #263140));
+      color: #f5f7fa;
+
+      &:is(:hover, :focus-visible) {
+        --twb-album-button-accent: var(--twb-accent-hover);
+      }
+    }
+
+    ._25YVDTaClw6Y2COPsU0UaV.QyUkuqzAvp-ZDqgTGHAry:not(._16orP4-o053UqiV86mSNVj) > ._1FnTqlsi2_-TJf1d5apoS6 {
+      background-color: var(--twb-active-accent);
+    }
+
+    /* Major updates use a tinted label and the existing side marker. */
+    ._39Zk32AvV5cr6g-83IVRVS ._1ujzuoxGhLunHZQqHAqRgg,
+    ._1ujzuoxGhLunHZQqHAqRgg._29bW1yCn25VTm4bFameBaV,
+    ._3_SEiDNs-lzwV7cTF6gcgt ._3bWTO29arCCJ6PBGRZ7fRy ._2WwG2r8yZuu2EMJgFTQZp8 .Udzrpqr8534T5DvVZveNP {
+      color: var(--twb-game-accent-text);
+    }
+
+    ._39Zk32AvV5cr6g-83IVRVS ._3oMUSjOFNB0E9LWcL2sE7 {
+      background: linear-gradient(to right, transparent,
+        color-mix(in srgb, var(--twb-active-accent) 26%, transparent) 18px,
+        var(--twb-active-accent) 18px);
+    }
+
+    @media (prefers-reduced-transparency: no-preference) {
+      .A6G1leLXs7Vqw45hoXg-l ._3QS6OBHpvI5bXsSQA2zQuW:not(._1HAb-NaNR6acl6S32uCNZ_, ._1n1XZN80npQUhJqmDuo8eF) {
+        background-color: var(--twb-game-card);
+        border-radius: var(--twb-game-radius);
+
+        &:is(:hover, :focus-within) {
+          background-color: var(--twb-game-card-hover);
+        }
+      }
+
+      /* Paint the outside of each event once. Steam also paints its clickable inner content. */
+      .UVeN0kaD3zv1feMj_mMw5:is(._1AYE16384J_ecLpN0sEYc5, .fmLfuqm0Lxq5iPS5EHCAW,
+        ._39Zk32AvV5cr6g-83IVRVS, ._3xi-HLpFVHaakihoqhQ_6C) {
+        background: var(--twb-game-card) !important;
+        border-radius: var(--twb-game-radius);
+        backdrop-filter: var(--twb-game-card-blur);
+        border-image-source: none;
+        border-color: var(--twb-game-card-border);
+        box-shadow: 0 2px 12px rgba(13, 19, 28, .14);
+
+        &:is(:hover, :focus-visible, :has(:focus-visible)) {
+          background: var(--twb-game-card-hover) !important;
+        }
+
+        &:is(._39Zk32AvV5cr6g-83IVRVS, ._3xi-HLpFVHaakihoqhQ_6C) {
+          border-color: color-mix(in srgb, var(--twb-active-accent) 55%, var(--twb-game-card-border));
+        }
+
+        & :is(.LibriMVXcLl1HB60ZUp78, ._1HZy7BvOZuPT8feUwadL4W, ._1wJJQwnV-ssGrL0xveFujy,
+          ._1cTQlOcbPwx6RW55bVgCN, ._2Dbxm-Lv_YU2jN88HErlMS) {
+          background: transparent;
+        }
+
+        & ._1WdC0YUP8FT0dYWZ-QIVZL {
+          background: linear-gradient(105deg, var(--twb-game-accent-fill), transparent);
+        }
+
+        & .fGDsmh9vz8h0RMEoRoAvF._3cX_vEKsN9S9EmR0O5w1Ol {
+          opacity: .36;
+        }
+      }
+
+      .UVeN0kaD3zv1feMj_mMw5 .NEMXhMlqXOCJwfgWlHXhT,
+      .UVeN0kaD3zv1feMj_mMw5 .NEMXhMlqXOCJwfgWlHXhT.Yo3XX_JHkn0gKBlBhDvyg,
+      ._31ptFGGMZrSQc5BCX1e5lm._3KfxIwlXEvum7FCD_AM2_t,
+      ._31ptFGGMZrSQc5BCX1e5lm ._38t1mljBjmJfqjpVzMT1CG,
+      ._3LE-6w1ItIAB4CKJFCa3Od,
+      ._1ckgRqBDUbThcwQTHHL6K0,
+      ._1rjqv6aCi9t7H-prIq99fk {
+        background: var(--twb-game-card);
+        border-radius: var(--twb-game-radius);
+        border-image-source: none;
+        backdrop-filter: var(--twb-game-card-blur);
+        box-shadow: 0 2px 12px rgba(13, 19, 28, .12);
+      }
+
+      ._2ycfNEAjDWvJwI6a-Wef4Q ._1dnSK2Mfg0BLZEr7qHSm_m {
+        background: var(--twb-game-card);
+        border-radius: var(--twb-game-radius);
+        border-color: var(--twb-game-card-border);
+      }
+
+      /* Nested highlights retain a little separation from the glass sidebar. */
+      ._31ptFGGMZrSQc5BCX1e5lm._3KfxIwlXEvum7FCD_AM2_t ._38t1mljBjmJfqjpVzMT1CG,
+      ._3LE-6w1ItIAB4CKJFCa3Od ._2SAb6geDpe6toA1GaP0GjH {
+        background: rgba(32, 40, 53, .16);
+        backdrop-filter: none;
+      }
+
+      .UVeN0kaD3zv1feMj_mMw5:has(._26QliGU0MSP6WN4r-RtI5q)
+        .NEMXhMlqXOCJwfgWlHXhT:is(:hover, :has(:focus-visible)) {
+        background: var(--twb-game-card-hover);
+      }
+
+      ._25f0fX6qbgdB7O_lMrbhCN {
+        background: rgba(32, 40, 53, .15);
+      }
+
+      ._3x31AgESSlUqX3D4MTHv2m ._1JlC29Ic6L-QvL-39X_d-X:not(:focus) {
+        background: var(--twb-game-card);
+      }
+
+      /* A solid canvas below the header art also covers the virtual list's unpainted rows. */
+      :scope._3wZikWklEMl4xapKRF27D_ {
+        --twb-achievement-background: var(--twb-game-detail-surface);
+        background: var(--twb-achievement-background) !important;
+        backdrop-filter: none;
+
+        & :is(._3QiLME_kg4Up_n8S_zibeh, ._1BnbXfdEvRubouJucJRU7z) {
+          background-color: var(--twb-achievement-background);
+        }
+
+        & ._1BnbXfdEvRubouJucJRU7z [data-index] {
+          background-color: var(--twb-achievement-background);
+        }
+      }
+
+      .ODpLjkbgMnhnQTcm8ZCMO ._3Fjw7Sm_QUgOr8r3khWTSm {
+        background: linear-gradient(to bottom, transparent, var(--twb-achievement-background, #161d26));
+      }
+
+      /* Use the same opaque canvas as achievements. Artwork and embeds stay intact. */
+      ._1KsYSVzmvIfRivBTcx-_GE._3_SEiDNs-lzwV7cTF6gcgt {
+        background: var(--twb-game-detail-surface);
+        backdrop-filter: none;
+        box-shadow: 0 2px 16px rgba(13, 19, 28, .22);
+      }
+    }
+  }
+}

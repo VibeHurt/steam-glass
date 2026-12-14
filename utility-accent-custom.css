@@ -1,0 +1,3 @@
+:root {
+  --twb-utility-accent-override: var(--twb-utility-custom-accent, #1a9fff);
+}

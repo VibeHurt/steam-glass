@@ -1,0 +1,23 @@
+/* Steam uses the same popups inside the main document and in child windows.
+   A dark tint remains readable even when the native window has no backdrop. */
+:is(
+  .PP7LM0Ow1K5qkR8WElLpt, /* desktop context menu */
+  ._3pofGqV0buiKAfMPEs3_82, /* desktop menu popup */
+  .Eq8Px4ixn5sAFSR6_9wWQ, /* Supernav popup */
+  .HoGkIKTQnkTEFGjqO-GMl, ._3_9U0uxBr0_KeQ9j-a6nfh, /* account menu */
+  ._1UgM1Pm8SbTWX7_2f-crGt, /* notification bell */
+  ._30wJO3MC4x-I1OWpy1TAeE._DialogInputContainer, /* settings dropdown */
+  .chatActionMenu.popupMenu,
+  .ZmMzAFCxvwjUFR245iuLe, ._12DEITwNCR63H338pFyoji,
+  ._2LigNhjmULtkRCXW5237ai, .BaERlvVMT45z7ZQ-TZiAe
+) {
+  background: rgba(45, 51, 61, .89) !important;
+  backdrop-filter: blur(20px) !important;
+}
+
+/* The menu can carry its own menu wrapper. Paint the outer surface once. */
+:is(.PP7LM0Ow1K5qkR8WElLpt, ._3pofGqV0buiKAfMPEs3_82)
+  :is(._3pofGqV0buiKAfMPEs3_82, .Eq8Px4ixn5sAFSR6_9wWQ, ._1UgM1Pm8SbTWX7_2f-crGt, .HoGkIKTQnkTEFGjqO-GMl, ._3_9U0uxBr0_KeQ9j-a6nfh) {
+  background: transparent !important;
+  backdrop-filter: none !important;
+}

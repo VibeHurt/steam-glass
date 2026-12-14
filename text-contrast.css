@@ -1,0 +1,74 @@
+/* Center the shadow on the glyphs to avoid a raised edge on small text. */
+@media not (forced-colors: active) {
+  @scope (:where(
+    html[data-twb-acrylic] > body,
+    body:has(._3Z7VQ1IMk4E3HsHvrkLNgo), /* desktop navigation, library and downloads */
+    ._1rDh5rXSFZJOqCa4UpnI4z,
+    ._3vCzSrrXZzZjVJFZNg9SGu,
+    ._1bq4x9pa4-9RLY-dXWUZTp,
+    ._3Sb2o_mQ30IDRh0C72QUUu,
+    html.friendsui-container.client_chat_frame > body,
+    #popup_target.popup_chat_frame,
+    .ModalDialogPopup, .FullModalOverlay, .Rp8QOGJ2DypeDniMnRBhr,
+    .ModalPosition_Content:has(.GenericConfirmDialog:is(.YmQ9vcw08n7STkTEQLiYW, ._2siQZCB9yAOkiG8N-zRZEe)),
+    .ContextMenuPopupBody, .HoverPopupBody,
+    .PP7LM0Ow1K5qkR8WElLpt, ._3pofGqV0buiKAfMPEs3_82, .Eq8Px4ixn5sAFSR6_9wWQ,
+    .HoGkIKTQnkTEFGjqO-GMl, ._3_9U0uxBr0_KeQ9j-a6nfh, .chatActionMenu.popupMenu,
+    ._1UgM1Pm8SbTWX7_2f-crGt, ._1OOQPJx0nCNP9ME9toCmV7,
+    body.GamepadUI, body[class*="BigPicture"], body[class*="QuickAccess"], body[class*="MainMenu"],
+    #global_header, [data-featuretarget="store-menu-v7"], .XLbP8xOkCYw-,
+    #responsive_page_template_content, .responsive_page_content, #BG_bottom, #blotter_page
+  )) {
+    :scope {
+      text-shadow:
+        0 0 1.35px rgba(12, 17, 23, .55),
+        0 0 3px rgba(12, 17, 23, .21);
+    }
+
+    :where(svg, canvas, input, textarea, select, [contenteditable]:not([contenteditable="false"])) {
+      text-shadow: none;
+    }
+  }
+
+  /* Small labels on the glass need a tighter edge than general window text. */
+  :is(
+    ._3few7361SOf4k_YuKCmM62 :is(
+      ._1W1to_azoBRG95oNAFpf9Q, ._3w92Ej5Kq7nbt5WACQ6jwI, ._1PBuyc38k9xkUt4KB_lXh-,
+      ._3qIXY674NedSZNa-CXtNlt, ._33C6cdP-j-G568fKF9rz0p > span, ._2PPbMrzl8PKBwpkjYs9b0i,
+      ._2NyRKE2oI1jbaiJwFLf7CY, ._1eeh17Xj8zm6uX658u2Inb, ._2BdpWib8Zcj3QSkXzmGgIB
+    ):not(:is([aria-disabled="true"], .aIeh3X5T2M074RLW1qn6_) *),
+    ._17uEBe5Ri8TMsnfELvs8-N :is(.DVBcpUzJ0x6kaRMfug0OJ, ._28IqrZIgxpqkUQyhdaLDUN,
+      ._1xu4iu0Qa3cGcIr-rZAsVb, ._2rlKqvybYupc-uk64cdQ8D, ._11NNMU7s1rEnvE2bfegIiX),
+    ._1J28NGrw629-j5cVtncv_ :is(._3pteVMTgNRdIzZreR6HnTp, ._3s0LVYddVEc1fa7aGrAd9C),
+    :is(.A50jNCeC60w-, .VPhSLWXWrdI-):not(.BasicUI *) p.-V10ZWmz3JE-,
+    .pagecontent.friends .friends_nav :is(.count, h4),
+    .review_list :is(.review_box .header, .review_box .posted, .giantNumberSubhead, .workshopBrowsePagingInfo)
+  ) {
+    text-shadow: 0 0 1px rgba(15, 21, 29, .92), 0 1px 2px rgba(15, 21, 29, .50);
+  }
+
+  ._3few7361SOf4k_YuKCmM62 :is(.dbACWBb8zr4cf4u05jQ4x, ._2w3bWoo3w9AQyfG_olmXLM),
+  ._2n6FNLKyb6al_YPk13xS7S:not(.BasicUI *) .d9dlNsZ74TUTz3j0b1Syi ._g4ceYb5tVuSmXg0aNEdR ._1L9a0QuKYIDA8pw0ztz0tr,
+  ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL) .DialogBody
+    :is(.xaKMOMnrD4cxBofrqNxTd, ._3zuICQ63IRympzZ6qgs-5O, .HxqeaLbjhdRiSTK8ZFwxJ),
+  body:has(.addfunds_about) :is(.page_header_ctn .breadcrumbs, .addfunds_about, .addfunds_footer, .accountInfoBlock) {
+    text-shadow: 0 0 1px rgba(15, 21, 29, .72), 0 0 2px rgba(15, 21, 29, .30);
+  }
+}
+
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  @scope (:is(._2Nq6ov7A1hGcHXVOXNt_OE, ._3wZikWklEMl4xapKRF27D_):not(.BasicUI *, .GamepadMode *)) {
+    .S2Fu9HxHCA5MaCLGrN2ib ._19LfMT7PFWg2xHOqNjR99q,
+    .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl,
+    .DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:not(
+      .MlIXKunKl2551UUqz4gtF, [aria-disabled="true"]
+    ) ._2sNDjgK9EWiPLdNGkjun-w,
+    .UVeN0kaD3zv1feMj_mMw5 :is(._3dJ4Bq6Msivz5-UIHzSEQu, .Ru7OBQzSxqIo3jIsbtV9g,
+      ._3fsjzvni7TQ1NphLHM_5r3, ._3zwBRDW1egliiT4pKYIXap, ._29bW1yCn25VTm4bFameBaV),
+    :is(._1Q2q_tQ9_Eq8YdEHNAHS3F, ._31ptFGGMZrSQc5BCX1e5lm, ._25f0fX6qbgdB7O_lMrbhCN,
+      ._3LE-6w1ItIAB4CKJFCa3Od, .z8GYwNt_nbBZrf7OVjs-s, ._1EC1xjjUGqI7fqX6PVzJA3,
+      ._2DloxrGwBEsNnLaD81WJk1, ._1HHLcoc2RojOP6yDCiMitt) {
+      text-shadow: 0 0 1.2px rgba(15, 21, 29, .84), 0 0 2.4px rgba(15, 21, 29, .32);
+    }
+  }
+}

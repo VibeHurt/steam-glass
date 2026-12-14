@@ -1,0 +1,11 @@
+html,
+body,
+#root {
+  background: transparent !important;
+}
+
+/* Put the tint on the toast itself, preserving its icon, content and states. */
+._1OOQPJx0nCNP9ME9toCmV7 {
+  background: rgba(35, 38, 46, .89) !important;
+  backdrop-filter: blur(20px);
+}

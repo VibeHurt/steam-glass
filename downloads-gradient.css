@@ -1,0 +1,10 @@
+@import url("./downloads-clear.css");
+
+@media (prefers-reduced-transparency: no-preference) and (forced-colors: none) {
+  ._1bq4x9pa4-9RLY-dXWUZTp ._373v1eWNyaPKhgnea9FZSt {
+    background-image: linear-gradient(to right,
+      color-mix(in srgb, var(--twb-active-accent) 34%, transparent),
+      color-mix(in srgb, #10161d 44%, transparent) 55%
+    );
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "name": "Steam Glass",
+  "author": "VibeHurt",
+  "description": "Keeps Steam's design intact and exposes client windows, menus, notifications, and friends panels to a Windows blur compositor.",
+  "version": "1.0",
+  "github": { "owner": "VibeHurt", "repo_name": "steam-glass" },
+  "dependencies": ["steam-glass-acrylic"],
+  "RootColors": "theme-colors.css",
+  "Conditions": {
+    "Steam Accent": {
+      "description": "Choose a custom color, Windows accent, Millennium accent, or Steam blue. The Windows accent requires theme scripts. Set custom colors on the Colors tab.",
+      "tab": "Appearance",
+      "default": "Custom Color",
+      "values": {
+        "Custom Color": {},
+        "Windows Accent": {
+          "TargetCss": { "affects": [".*"], "src": "accent-windows.css" },
+          "TargetJs": { "affects": [".*"], "src": "accent-windows.js" }
+        },
+        "Millennium Accent": {
+          "TargetCss": { "affects": [".*"], "src": "accent-millennium.css" }
+        },
+        "Steam Blue": {
+          "TargetCss": { "affects": [".*"], "src": "accent-steam.css" }
+        }
+      }
+    },
+    "Secondary Window Accent": {
+      "description": "Sets the accent for Steam settings, the gallery, server browser, and dialogs. Set a separate color on the Colors tab.",
+      "tab": "Appearance",
+      "default": "Shared Accent",
+      "values": {
+        "Shared Accent": {},
+        "Custom Color": {
+          "TargetCss": { "affects": [".*"], "src": "utility-accent-custom.css" }
+        }
+      }
+    },
+    "Text Shadow": {
+      "description": "Adds a soft shadow to improve text readability over blurred backgrounds.",
+      "tab": "Appearance",
+      "default": "Soft Shadow",
+      "values": {
+        "Steam Default": {},
+        "Soft Shadow": {
+          "TargetCss": { "affects": [".*"], "src": "text-contrast.css" }
+        }
+      }
+    },
+    "Text Color": {
+      "description": "Lightens settings descriptions, labels in the Library, profile, wishlist, and wallet, as well as tooltips and your own messages.",
+      "tab": "Appearance",
+      "default": "Lightened",
+      "values": {
+        "Steam Default": {},
+        "Lightened": {
+          "TargetCss": { "affects": [".*"], "src": "text-colors.css" }
+        }
+      }
+    }
+  },
+  "Patches": [
+    { "MatchRegexString": "^Steam$", "TargetCss": "downloads-gradient.css" },
+    { "MatchRegexString": "^Steam$", "TargetCss": "libraryroot.custom.css" },
+    { "MatchRegexString": "^Steam$", "TargetCss": "game-details.css" },
+    {
+      "MatchRegexString": "^(Steam|Steam Games List|SharedJSContext|Steam Shared Context presented by Valve™|https://steamloopback\\.host/index\\.html(?:[?#].*)?)$",
+      "TargetJs": ["chat-window.js", "acrylic-window.js"]
+    },
+    { "MatchRegexString": "^OverlayBrowser_Browser$", "TargetCss": "libraryroot.custom.css" },
+    { "MatchRegexString": "^SP Overlay:", "TargetCss": "libraryroot.custom.css" },
+    { "MatchRegexString": "^SteamBrowser_Find$", "TargetCss": "libraryroot.custom.css" },
+    { "MatchRegexString": "^OverlayTab\\d+_Find$", "TargetCss": "libraryroot.custom.css" },
+    { "MatchRegexString": "Supernav$", "TargetCss": "menu.custom.css" },
+    { "MatchRegexString": "Menu$", "TargetCss": "menu.custom.css" },
+    { "MatchRegexString": ".ContextMenuPopupBody", "TargetCss": "menu.custom.css" },
+    { "MatchRegexString": "^notificationtoasts_", "TargetCss": "notifications.custom.css" },
+    { "MatchRegexString": "^Steam Big Picture Mode$", "TargetCss": "bigpicture.custom.css" },
+    { "MatchRegexString": "^QuickAccess_", "TargetCss": "bigpicture.custom.css" },
+    { "MatchRegexString": "^MainMenu_", "TargetCss": "bigpicture.custom.css" },
+    { "MatchRegexString": ".friendsui-container", "TargetCss": "popup-surfaces.css" },
+    { "MatchRegexString": ".*", "TargetCss": "friends.custom.css" },
+    { "MatchRegexString": ".*", "TargetCss": "accent.css" },
+    { "MatchRegexString": ".*", "TargetCss": "utility-windows.css" },
+    {
+      "MatchRegexString": ".ModalDialogPopup",
+      "TargetCss": "libraryroot.custom.css",
+      "TargetJs": "acrylic-window.js"
+    },
+    { "MatchRegexString": ".FullModalOverlay", "TargetCss": "libraryroot.custom.css" },
+    { "MatchRegexString": ".Rp8QOGJ2DypeDniMnRBhr", "TargetCss": "signin.custom.css" }
+  ],
+  "Steam-WebKit": "webkit.css"
+}

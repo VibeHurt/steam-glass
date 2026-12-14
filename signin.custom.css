@@ -1,0 +1,12 @@
+/* Steam sign-in and account chooser window. */
+
+html,
+body,
+#root,
+body > #root > div:first-child,
+.ModalPosition_Content,
+.ModalDialogPopup,
+.FullModalOverlay {
+  background-color: transparent !important;
+  background-image: none !important;
+}

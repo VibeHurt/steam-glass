@@ -1,0 +1,12 @@
+:root {
+  /*
+   * @name Steam Accent
+   * @description Color for active tabs, icons, links, and indicators.
+   */
+  --twb-accent: #1a9fff;
+  /*
+   * @name Secondary Window Accent
+   * @description Separate color for Steam settings, the gallery, server browser, and dialogs.
+   */
+  --twb-utility-custom-accent: #1a9fff;
+}

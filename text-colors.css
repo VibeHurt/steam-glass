@@ -1,0 +1,352 @@
+@media not (forced-colors: active) {
+  /* Chrome, library and downloads use the same light gray for small labels. */
+  :is(
+    ._3Z7VQ1IMk4E3HsHvrkLNgo ._2UyOBeiSdBayaFdRa39N2O:not(._2hcblpUHuN5CYOoq6eU2y0),
+    ._3yD46y5pd3zOGR7CzKs0mC ._2jphjrSifC6orDT4g_7Wd,
+    .UkR3sY319PuaUNuUWks2K ._2m_orETo6AghzAnc0sISCt,
+    ._3vCzSrrXZzZjVJFZNg9SGu :is(._1sCy-pm412Smb0wJx0W-4, ._3wJnTtcTLEp0R7eQj_mK8Y),
+    ._3vCzSrrXZzZjVJFZNg9SGu :is(._2foCkpRXhqq0UGVE50BWqj, ._1TdaAqMFadi0UTqilrkelR):not(._2Sdix9OOEHP6z_b4W2oaU9, :hover) ._3OhUxFVlQYr9W5ThxstR8k,
+    ._17uEBe5Ri8TMsnfELvs8-N :is(._1xu4iu0Qa3cGcIr-rZAsVb, ._2rlKqvybYupc-uk64cdQ8D, ._11NNMU7s1rEnvE2bfegIiX),
+    ._3SkuN_ykQuWGF94fclHdhJ ._2aw5aUUo3lrK6wxJb4_ms5:not(._1MNhU5EYdeegJRmQ51prWb),
+    ._3Sb2o_mQ30IDRh0C72QUUu ._1ljKTq3H58WbDZGNPfM0TY,
+    ._1bq4x9pa4-9RLY-dXWUZTp :is(._1CGnw50aAma6AYKF51Qzsm, ._2ckIrOaAwEey3RdOBG-FJS, ._3tEPpl-d9-fiCX5AdJiXJL, ._117rQTHH1RIewY7sSlvg3Z, ._34H1wIZZZBEL43X2j8RFu6),
+    ._1bq4x9pa4-9RLY-dXWUZTp .Bku7JSkuQ7NyWi6M4w1sl .sv3ZHPWbrD7yjwx5Mi3u5 :is(div, ._1dHjjSl-57o1KQsQ1m1HSA:not(._3WavcSX0NkHlBh5fICWKyB)),
+    ._1bq4x9pa4-9RLY-dXWUZTp ._1SyggnJY6qbRSmbZpkK3-H > div[aria-label]
+  ):not(:hover, :active, :disabled, [aria-disabled="true"]) {
+    color: #d7e2ee;
+  }
+
+  ._3SkuN_ykQuWGF94fclHdhJ ._2aw5aUUo3lrK6wxJb4_ms5:not(._1MNhU5EYdeegJRmQ51prWb, [aria-disabled="true"]) {
+    opacity: 1;
+  }
+
+  .DesktopUI ._29uten9Yy8q-n7woDEOXVF,
+  .DesktopUI ._3A3N3EnrSNMQLL058Qbzsn {
+    color: #c4d0de;
+    opacity: 1;
+  }
+
+  /* Shared settings descriptions cover every page, including controls added by Steam. */
+  :is(._3few7361SOf4k_YuKCmM62, ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL))
+    .eKmEXJCm_lgme24Fp_HWt:not(
+    .aIeh3X5T2M074RLW1qn6_, [aria-disabled="true"]
+  ) ._1W1to_azoBRG95oNAFpf9Q,
+  ._3few7361SOf4k_YuKCmM62 :is(
+    ._3w92Ej5Kq7nbt5WACQ6jwI, ._1PBuyc38k9xkUt4KB_lXh-, ._33C6cdP-j-G568fKF9rz0p > span,
+    ._2NyRKE2oI1jbaiJwFLf7CY, ._1eeh17Xj8zm6uX658u2Inb, ._2KgeKsqRFBSwJXDDLlYFj7
+  ):not([aria-disabled="true"], :is([aria-disabled="true"], .aIeh3X5T2M074RLW1qn6_) *) {
+    color: #e8edf3;
+  }
+
+  ._3few7361SOf4k_YuKCmM62
+    ._7EGqd8bdiXJBd2fj5Hh8r[role="radio"]:not([aria-disabled="true"])
+    ._3HgL0eRQXwU6dIEXXK6qba ._2BdpWib8Zcj3QSkXzmGgIB {
+    color: #e8edf3;
+  }
+
+  ._3few7361SOf4k_YuKCmM62
+    ._1-vlriAtKYDViAEunue4VO:not(._2DpXjzK3WWsOtUWUrcuOG7, .oUzYn48NLkHPRjiT8W86M, [aria-disabled="true"], :hover, :focus-within)
+    ._2PPbMrzl8PKBwpkjYs9b0i {
+    color: #e1e8f0;
+  }
+
+  ._17uEBe5Ri8TMsnfELvs8-N ._1Gu1U2_kcg3AWLrXQgX5S6 .DVBcpUzJ0x6kaRMfug0OJ,
+  ._17uEBe5Ri8TMsnfELvs8-N ._3_xMyCJAh_Dv99KgZ54P3j:not(:hover) ._28IqrZIgxpqkUQyhdaLDUN {
+    color: #eff3f7;
+    font-weight: 400;
+  }
+
+  /* Utility dialogs have thinner secondary labels under the window tint. */
+  ._3few7361SOf4k_YuKCmM62 ._3qIXY674NedSZNa-CXtNlt,
+  ._1tQy-wDVMFDobGfNObgSHR ._1cXzMrhKqoTeIK_bPpNLIC ._1LM_TWL_05e13S1LS9wHao,
+  ._2rxrVvbku0AC8Qbequ4-z9 ._2cIK-w-zexbpzoh8jWH-tn,
+  ._2rxrVvbku0AC8Qbequ4-z9 .c8HfPY9sQZdSZtTna_qYB:not(._3vedM8he3cvXOGRug4HKZE) ._3MUXEF0e040pVLXsjVSJ0o,
+  ._2siQZCB9yAOkiG8N-zRZEe ._2V8QeCkR06XqFUJO_GDTVP ._2sEmBD0BnXW-eo2PlLcaLV {
+    color: #c4d0de;
+  }
+
+  ._1tQy-wDVMFDobGfNObgSHR ._1cXzMrhKqoTeIK_bPpNLIC ._1LM_TWL_05e13S1LS9wHao {
+    opacity: .9;
+  }
+
+  ._1J28NGrw629-j5cVtncv_ :is(._3pteVMTgNRdIzZreR6HnTp, ._3s0LVYddVEc1fa7aGrAd9C) {
+    color: #e8edf3;
+  }
+
+  ._3few7361SOf4k_YuKCmM62 :is(.dbACWBb8zr4cf4u05jQ4x, ._2w3bWoo3w9AQyfG_olmXLM),
+  ._2n6FNLKyb6al_YPk13xS7S:not(.BasicUI *) .d9dlNsZ74TUTz3j0b1Syi ._g4ceYb5tVuSmXg0aNEdR
+    :is(._1G9v2mshuM0YQNG51iX5fH, ._2B8djgiwv5XCyvzl7GxWBA, ._3HOm6KmoXLktGGI2qrr6bu),
+  ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL) .DialogBody
+    :is(.xaKMOMnrD4cxBofrqNxTd, ._3zuICQ63IRympzZ6qgs-5O, .HxqeaLbjhdRiSTK8ZFwxJ),
+  ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL) ._1wSQxXZWWYuvKQyTg1CHKj a:not(:hover, :focus-visible),
+  :is(._34lrt5-Fc3usZU6trA1P0-, ._2TYVGoD27ZMfjRirKQNLfk,
+    ._3pS8kMrtScuY1Qf-W8tmRV ._1nfJNsQjTOXSQQyFahGnRi):not(.BasicUI *) {
+    color: #dde6ef;
+  }
+
+  body:has(.addfunds_about) :is(
+    .page_header_ctn .breadcrumbs, .page_header_ctn .breadcrumbs a:not(:hover, :focus-visible),
+    .addfunds_about, .addfunds_footer, .accountInfoBlock .block_header, .accountInfoBlock .accountData.price
+  ) {
+    color: #e2ebf4;
+  }
+
+  /* Offline users remain visually distinct from the blue and green statuses. */
+  :where(.friendlist, .FriendsListContent) .friend.offline:not(.editNickname)
+    :is(.playerName, .nOdcT-MoOaXGePXLyPe0H, .mediumName) {
+    color: #d8e2ed;
+  }
+
+  :where(.friendlist, .FriendsListContent) .friend.offline:not(.editNickname)
+    :is(.richPresenceLabel, ._2Ri005Wg_uXDTa71kdRbcN) {
+    color: #c4d0de;
+  }
+
+  /* Steam dims text in sent messages. Preserve formatting and message states. */
+  :where(.chatWindow, .multiChatDialog) .msg.isCurrentUser:not(
+    .ChatMessageErrorSending, .ChatMessageDeleted, .ChatMsgSlashEmote, .serverMsg
+  ) .msgText:not(.MessageFromBlockedUser) {
+    color: #e2ebf4;
+  }
+
+  /* Steam Community's activity feed uses legacy WebKit classes. */
+  #blotter_page :is(
+    .blotter_gamepurchase_content, .blotter_gamepurchase_details, .dynamiclink_description
+  ) {
+    color: #e2ebf4;
+  }
+
+  #blotter_page :is(
+    textarea.commentthread_textarea, .commentthread_textarea textarea,
+    #blotter_statuspost_textarea, #friendactivity_right_column input[type="text"]
+  )::placeholder {
+    color: #c4d0de;
+    opacity: 1;
+  }
+
+  /* Rollups: the action is a text node, with separate profile and game links. */
+  #blotter_page .blotter_daily_rollup_line {
+    color: #c0cad6;
+    & a:any-link:not(:hover, :focus-visible, .nickname_block, .nickname_block *) {
+      color: #f7f9fd;
+      &[href*="/app/"], &[href*="/games/"] { color: #deedfd; }
+    }
+    & a:any-link:is(:hover, :focus-visible) {
+      color: #fff;
+      text-decoration: underline;
+    }
+  }
+
+  /* Steam uses separate spans for aliases and brackets in desktop and web views. */
+  :is(.nickname_block, .playerNickname, .playerNicknameBracket, .ZB-R4uHYARJnSkh1ZYqp1,
+    ._2saJTAocZ9TnYXTGvnqUMC, ._3qa8cpVZ8PcsB3PpYNfVgb, ._3XEmWmfQy7gbYJ4KJ1N9tp,
+    ._2dKJqMZUnKQIInZReBkcRI, ._1YqYJ2yaHfODWbIB0abgzQ, ._2n0ipWJFroZdQVwkXHqdJL,
+    ._2YpLUGZ7uC8ZZn67r0WFW_, .szPt8KrbTKRRN-OplQc-d, ._1SWhpi9ByGQrwHGQgTJCF5
+  ):not(.BasicUI *, .GamepadMode *, .editNickname *, input, textarea, [contenteditable="true"]) {
+    color: #b7cce5 !important;
+    opacity: 1;
+    font-weight: 400;
+  }
+
+  .profile_subpage_column:has(.profile_small_header_additional) .maincontent:has(.friendBlock) {
+    &, & :is(h1, h2, h3, .friendBlock.offline, .friendBlock.offline > a) { color: #e2ebf4; }
+    & .friendSmallText { color: #c0cad6; }
+    & .friendSmallText a:not(:hover) { color: #f5f8fc; }
+  }
+
+  /* Friend code, quick invite and profile search all share this page. */
+  :is(.A50jNCeC60w-, .VPhSLWXWrdI-):not(.BasicUI *) p.-V10ZWmz3JE- {
+    color: #e8edf3;
+  }
+
+  .A50jNCeC60w-:not(.BasicUI *) .RlZONZP2PVo-::placeholder {
+    color: #dce4ec;
+    opacity: 1;
+  }
+
+  /* Metadata shared by the Community profile pages and the Store wishlist. */
+  .pagecontent.friends :is(.friends_nav .count, .friends_limit, .profile_friends .state_block, .search_results_none),
+  .review_list :is(.review_box .header, .review_box .posted, .review_box .control_block,
+    .review_box .control_block .text, .giantNumberSubhead, .workshopBrowsePagingInfo),
+  .ErLZ35-FvjE- :is(.qaT2YvwApZE- .xMHnQPzVAX0-, .qaT2YvwApZE- ._6JCZzdWjmVI-, ._84blVQ488Xk- .AXAEoGZEJj0-),
+  .jGMVnjZbmZM- :is(.Of41uRacYLU- .BKhk6CZ5ib0-, .PE-3oq-yIvg- .uQ8Li0MwEhQ-,
+    .PE-3oq-yIvg- .ZdGB16lKY0I-, .PE-3oq-yIvg- .lgaj8WbBqtc-, .PE-3oq-yIvg- .U3ndjc3qoW8-) {
+    color: #e2ebf4;
+  }
+
+  :is(
+    .pagecontent.friends :is(.friends_search_text_box, .groups_search_text_box),
+    .ErLZ35-FvjE- .BuguuDRxadQ- input,
+    .jGMVnjZbmZM- .DFhzzTUhoEs- .QoJP0e0vzFA-
+  )::placeholder {
+    color: #cbd7e4;
+    opacity: 1;
+  }
+
+  ._1FyBL6obxHQ2Z2CsaV2Gbz:not(.HkTNMTzgCdY-DINJyKsGL) .DialogBody
+    :is(.r3hOLjghfVd2FkvKjlsrO, ._3FgV6oQH8JCN-J9BPCCs14, ._3OwCSCZC5BPFq4X7PLVzKp,
+      ._2Dfy8vuNMdABIKGO2KHbVF > span:not(._1KmR8MOpvgQ9OO2AmwOCca)) {
+    color: #dbe5ef;
+  }
+
+  .A6G1leLXs7Vqw45hoXg-l :is(.UhvgnRdPkZbRLaSD8iqLd, .xsBpzsjWWv0lqaQr0yzrG, .rMbCqh2ydczoq62EticF5),
+  .apphub_HomeHeader .apphub_StoreAppText,
+  .apphub_Card :is(.apphub_CardContentNewsDesc, .apphub_CardContentNewsDate, .apphub_CardTextContent,
+    .apphub_CardContentTitle, .apphub_CardContentGuideDesc, .apphub_CardContentDiscussionText,
+    .apphub_CardContentDiscussionDate, .apphub_CardCommentCount, .found_helpful, .reviewInfo),
+  .apphub_Card :is(.apphub_CardContentAuthorName, .apphub_CardContentMoreLink):not(.ignored, .in-game, .online),
+  .apphub_Card.interactable:hover :is(.apphub_CardContentAuthorName, .apphub_CardContentMoreLink):not(.ignored, .in-game, .online) a,
+  .apphub_Guides :is(.guide_home_category_count, .workshopItemCollection .workshopItemShortDesc,
+    .workshopItemCollection .workshopItemAuthorLine, .guides_home_section_desc),
+  :is(.apphub_Discussion_Content, .discussions_page, .grouppage_content_area, body:has(.forumtopic_comments, .forum_list_ctn, .forum_paging))
+    :is(.rightbox_list_header, .rightbox .description, .forum_op .content, .forum_topic_mini .forum_topic_name,
+    .forumtopic_reply_entry label, .forum_paging_summary, .forum_pagesize_options, .topicstats_label, .topicstats_value,
+    .forum_breadcrumbs .breadcrumb_current_page, .rightbox_content_header, .forum_op .date, .forum_audit,
+    .commentthread_comment_timestamp, .forum_comment_permlink a),
+  .apphub_Discussion_Content .forumtopic_comments
+    .commentthread_comment:not(.commentthread_deleted_comment, .commentthread_deleted_expanded) .commentthread_comment_text,
+  .review_page_content :is(.ratingBar, .recommendation_date, .review_rate_bar, .commentthread_count_label, .commentthread_subscribe_desc),
+  .review_page_content .friendBlock.offline :is(.friendSmallText, .friendSmallText a),
+  #wizard_contents :is(.help_lowlight_text, .help_purchase_detail_box, .help_purchase_detail_text,
+    .help_wizard_button_dark, .breadcrumbs, .breadcrumbs :is(a, span)) {
+    color: #e2ebf4;
+  }
+
+  .forumtopic_comments .commentthread_comment
+    :is(.commentthread_comment_author, .commentthread_author_link):not(.commentthread_deleted_comment *) {
+    opacity: 1;
+  }
+
+  :is(.apphub_SectionFilter, .apphub_Guides, .apphub_Discussion_Content)
+    :is(input.appHubsSearchText, input.discussionSearchText)::placeholder,
+  .review_page_content .commentthread_textarea::placeholder {
+    color: #cbd7e4;
+    opacity: 1;
+  }
+
+  .forum_topic_tooltip :is(.topic_hover_text, .topic_hover_row, .topic_hover_row .topic_hover_data),
+  .apphub_sectionTabs a.apphub_sectionTab:not(.active),
+  .apphub_Discussion_Content .rightcol .rightSectionTopTitle,
+  .discussions_page :is(.discussion_search_pagingcontrols, .searchresult_inreplyto, .searchresult_timestamp,
+    .searchresult_matches, .searchresult_matches .post_searchresult_simplereply, .searchresult_matches .forum_searchresult_reply_inner),
+  .discussions_page .post_searchresult :is(.bb_blockquote, .bb_quoteauthor),
+  body:has(.guideTop, .guide.subSections)
+    :is(.sharedfiles_item_page_header .breadcrumbs, .sharedfiles_item_page_header .breadcrumbs a,
+      .guideTopDescription, .guideAuthors, .numRatings, .subSectionDesc, .rightDetailsBlock,
+      .detailsStatLeft, .detailsStatRight, .stats_table, .rightSectionTopTitle,
+      .commentthread_count_label, .commentthread_subscribe_desc) {
+    color: #e2ebf4;
+  }
+
+  :is(#app_reviews_hash, .app_reviews_area) .review_box .control_block .text { opacity: 1; }
+
+  .apphub_sectionTabs a.apphub_sectionTab {
+    opacity: 1;
+  }
+
+  :is(#app_reviews_hash, .app_reviews_area) .review_box:not(.failed_content_check, .china_needs_approval)
+    :is(.content, .postedDate, .hours, .reviewer_hardware_container, .control_block .text, .vote_info:not(.valve_only)),
+  :is(#mainContents_sharedfiles, #ig_bottom:has(.workshopItemDetailsHeader))
+    :is(.breadcrumbs, .breadcrumbs a, .detailsStatLeft, .detailsStatRight, .rightSectionTopTitle, .rightSectionTitle,
+      .sharedfiles_usercontrols_label, .workshopBrowsePagingInfo, .workshopItemDescriptionTitle, .workshopItemDescription,
+      .workshopItemApp, .commentsLink.changeLog, .statsBox th, .statsBox .header, .statsBox td:first-child, .statsBox td > span,
+      .statsBox .flot-tick-label, .statsBox .legendLabel),
+  body.v6.app :is(.breadcrumbs, .breadcrumbs a, .game_area_description, .game_area_description p,
+    .game_area_description_bodylabel, .sysreq_contents, .sysreq_contents :is(strong, li),
+    .recommendation_area_ctn :is(.reviewPostedDescription, .underlined_links),
+    .review_box :is(.content, .posted, .postedDate, .hours, .vote_info:not(.valve_only), .control_block .text)),
+  body.search_page :is(.pageheader, .searchbar .label, .search_name, .search_name .title, .search_released,
+    .search_collapse_block .block_header, .tab_filter_control_label, .tab_filter_control_count, .range_display),
+  #friendactivity_right_column :is(.friends_add_block, .friends_add_block a),
+  #mainContents_sharedfiles :is(.authorSection p, .authorSection a, .rightSectionMinorText),
+  #ig_bottom .stats_table :is(td, .sub),
+  .sharedfiles_item_page_header :is(.numRatings, .breadcrumbs a, .breadcrumb_separator),
+  #ig_bottom :is(.sectionTab .tabCount, .numRatings, .statsBox .jqplot-axis, .statsBox .jqplot-table-legend,
+    .statsBox .graphNotice, .statsBox .header > span),
+  ._1bGewp3tfzqAF6fVTFFUOz .UkR3sY319PuaUNuUWks2K :is(.MZPxEZcxAGtPDf1NYtouS, ._3izqEKa-zuPIrUDSm1bRvf):not(._2T8z7cCQDhMeevnGu74365),
+  #workshop_item_hover .hover_box,
+  .apphub_Guides .apphub_ContentGuides .workshopItemCollection:is(:hover, :focus-within) .workshopItemShortDesc,
+  #ig_bottom.mediaBody :is(#modalMediaRightScroll, .mediaSidebar) :is(.modalTags, .commentthread_comment_text, .commentthread_comment_timestamp),
+  html.client.DesktopUI body:has(.apphub_sectionTabs) div#footer.compact .footer_content #footerText,
+  html.client.DesktopUI body:has(.apphub_sectionTabs) div#footer.compact .footer_content #footerText a,
+  .commentthread_area
+    :is(.commentthread_count_label, .commentthread_subscribe_desc, .commentthread_comment_timestamp, .commentthread_comment_text):not(.commentthread_deleted_comment *, .commentthread_deleted_expanded *),
+  body:has(.sectionTab.moderatormessages, .commentthread_area[id^="commentthread_ModeratorMessage_"])
+    #mainContents :is(.commentnotification_title, .commentnotification_description, .commentnotification_date,
+      .group_breadcrumbs, .group_breadcrumbs a, .forum_op .date, .forum_op .authorline) {
+    color: #e2ebf4;
+  }
+
+  :is(#app_reviews_hash, [data-featuretarget="appreviews"]) .lsFCe2D6yJo-:not(.CahMCg7M10g-)
+    :is(.j8nIw0zXcJo-, .bgorXAs2e8Y-),
+  .workshopItemDetailsHeader .ratingSection :is(.fileRatingDetails, .numRatings),
+  body.search_page input.search_filter_suggest.blur,
+  body.search_page :is(#term, input.search_filter_suggest, .search_filter_suggest input)::placeholder,
+  #headerSearch.friend_activity_header_search input::placeholder,
+  #profileFriendSearchInputBox::placeholder,
+  .commentthread_area .commentthread_textarea::placeholder,
+  .apphub_Guides #AppHubSearch .searchTextContainer input.searchText::placeholder {
+    color: #cbd7e4;
+    opacity: 1;
+  }
+
+}
+
+@media (forced-colors: none) and (prefers-contrast: no-preference) {
+  ._3CJsgSK-y815Zeoe6bz6dh:not(.BasicUI *, .GamepadMode *) ._3_SEiDNs-lzwV7cTF6gcgt ._2KsEbGy9kiSDeQpcqEc9DG {
+    color: #dbe5ef;
+  }
+
+  @scope (:is(._2Nq6ov7A1hGcHXVOXNt_OE, ._3wZikWklEMl4xapKRF27D_):not(.BasicUI *, .GamepadMode *)) {
+    /* Steam sets gray !important for the recent playtime beside each friend. */
+    ._1GCZAht_W2I3Elndk5cU0- ._1xGH4bGLz6sI7erzB8VWff {
+      color: #dbe5ef !important;
+    }
+
+    ._1yWgPveQ73QeYCdLcs6oFQ :is(._3grvnr9zzkvx6NoBOdmTnf, ._2RkIcXHXACX4EdBluR3nAH, ._1S3Q9rK5wn6PAIXII0mBz4) {
+      color: #dbe5ef;
+      text-shadow: 0 1px 3px #101820;
+    }
+
+    /* Section headers, activity timeline, event titles and achievement names. */
+    ._1Q2q_tQ9_Eq8YdEHNAHS3F ._3i0kopAostOz2IDi9HqmeN,
+    .S2Fu9HxHCA5MaCLGrN2ib ._19LfMT7PFWg2xHOqNjR99q,
+    .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl .Gy1Y7lb4Y47vK8odzSru2,
+    ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH ._39Y01uSRcLiDg5DneTTR0m,
+    :is(._1gljEIuhbsQpFCWuVhdKTJ, ._3fsjzvni7TQ1NphLHM_5r3, ._1Cva_kor3lWBIoeu9cQxJq,
+      ._2DloxrGwBEsNnLaD81WJk1, ._1hCng1RGOB0Usr_3Uz2ZXg, ._2t0Fm9FFhcdDLlbSptB_vt) {
+      color: #edf2f7;
+    }
+
+    .DY4_wSF8h9T5o46hO5I9V ._1b6LYWVijW-9E4YV0keDWZ:not(
+      .MlIXKunKl2551UUqz4gtF, [aria-disabled="true"], :hover, :focus-within
+    ) ._2sNDjgK9EWiPLdNGkjun-w,
+    ._1j_gja8bHXjiS-BeSQk8hb ._1s_9cSxUjb4609MSH0EjWH :is(._2gLHbXukQBdrIKhqEYVvOe, .VKo9pLPbwpF3xIzL8Wnou),
+    ._3yTl3RiWfo-Itg-xp967wP ._3LIdsWmyIgctv5PqN0YTfM ._3jmKNZy10zi_ZKGqluFltQ,
+    .UVeN0kaD3zv1feMj_mMw5 .QCKBqF2k_sRLcXJ5qQIEl,
+    .UVeN0kaD3zv1feMj_mMw5:not(._39Zk32AvV5cr6g-83IVRVS)
+      ._1ujzuoxGhLunHZQqHAqRgg:not(._29bW1yCn25VTm4bFameBaV),
+    ._2_TE0KLOU7kWWxa9LS7iXA :is(._2QCkjbh7DpjfulLt-gMSxB, ._2_WwnsAHFIrNtqmPP5HSYz, ._1XRnApz7l5qm2BkR5hzzvS) {
+      color: #dbe5ef;
+    }
+
+    ._31ptFGGMZrSQc5BCX1e5lm :is(._3Cdin80d-hVsakHUZboheb, ._2L6IIbLCMWUJcOhliUVqKb):not(
+      :disabled, [aria-disabled="true"], :hover, :focus-visible
+    ),
+    ._1EC1xjjUGqI7fqX6PVzJA3:not(:hover, :focus-visible),
+    :is(.z8GYwNt_nbBZrf7OVjs-s, .IPyS4NVb7QjBlTALA_8U8, .Ru7OBQzSxqIo3jIsbtV9g, ._3zwBRDW1egliiT4pKYIXap,
+      ._3ZUP3RJr6PRn6IzODoxZDx, .ElNfQSVSKeMaOVHygQ4Nh, ._3ygGwhh7ez8rniqAnS8BeW,
+      .RYyD5fEHPeuLP7eKiYCce, ._3jC8om-5Sci_dkUB-6VYiU, ._14kZVEyaz7WX57N47z4Yr1, .uoFNFZ7Hs5cF1IjP2fvPw,
+      ._1F8RyqHWE1uz9fWgUhyN59, .zpBMRpPhaI6jqMh9-UQAi, .BDa6lbTAdR4RwtqgRNUnO, ._2dMi-HQygJER0QL_AaQNIj,
+      .nTb1NqsRSnwl0UTOYn_JA, ._30EfXN4e7Ca_0PoATtbeGx,
+      ._1i7oUcMQndXEBMEQz2zZ-r, ._1JSM3p613cpaG7NrYhBUHn, ._3bliNCUSDfthus6KnnkS0h,
+      .fr63xoSkjvqLHdsifa8li, ._1C3ChlmeBQeWaNo2u--Zl2, ._2LZ4vK_KnigpU4nOhD3Gic) {
+      color: #dbe5ef;
+    }
+
+    ._3x31AgESSlUqX3D4MTHv2m ._1JlC29Ic6L-QvL-39X_d-X::placeholder {
+      color: #c8d4e0;
+      opacity: 1;
+    }
+  }
+}

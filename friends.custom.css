@@ -1,0 +1,38 @@
+/* Steam gives both standalone windows a fullheight body and a popup_chat_frame
+   mount. The window title changes as chats open and close. */
+html.friendsui-container.client_chat_frame:is(.SavedDimensionsPopup, .ChatPopup),
+html:has(#popup_target.popup_chat_frame :is(.friendlist, .multiChatDialog)) {
+  background: var(--twb-window-background, #1b212a) !important;
+
+  & :is(body, #root, #popup_target, .PopupFullWindow, .FriendsListContent,
+        .multiChatDialog, .chatDialogs, .friendlistListContainer, .chatRoomListContainer) {
+    background: transparent !important;
+  }
+
+  /* The native compositor supplies the blurred wallpaper. Paint one tint on
+     each pane, including the single-window arrangement with chat docked. */
+  & :is(.friendlist, .chatWindow):not(.GamepadMode, .broadcastVisible) {
+    background: rgba(53, 60, 72, .32) !important;
+  }
+
+  & :is(.friendListHeaderContainer, .friendListFooter, .titleBarContainer.ChatTabs,
+        .chatWindow .chatHeader, .chatWindow .chatEntry) {
+    background: rgba(34, 42, 53, .32) !important;
+  }
+
+  & :is(.socialSearchContainer, .friendsListSectionTitle, .socialListTab.activeTab,
+        .chatTabSelector, .chatTabList .chatTab.active) {
+    background: rgba(65, 73, 85, .48) !important;
+  }
+
+  /* The composer has distinct plates under the text area and tool buttons. */
+  & .chatEntry :is(._3Ule3rolhZJiBN4yNNtk1s, ._2WfNoLBdfKwyutA6ho4aSH) {
+    background-color: rgba(26, 31, 39, .36) !important;
+  }
+}
+
+@media (forced-colors: none) and (prefers-reduced-transparency: no-preference) {
+  html[data-twb-acrylic] {
+    --twb-window-background: transparent;
+  }
+}

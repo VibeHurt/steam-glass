@@ -1,0 +1,13 @@
+/* Big Picture: transparent window canvas, with Steam's controls untouched. */
+
+html,
+body,
+#root,
+body > #root > div:first-child,
+body[class*="BigPicture"],
+body[class*="QuickAccess"],
+body[class*="MainMenu"],
+[class*="BigPictureBackground"] {
+  background-color: transparent !important;
+  background-image: none !important;
+}

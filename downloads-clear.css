@@ -1,0 +1,14 @@
+/* The download header paints over the desktop backdrop at several levels. */
+@media (prefers-reduced-transparency: no-preference) and (forced-colors: none) {
+  ._1bq4x9pa4-9RLY-dXWUZTp ._373v1eWNyaPKhgnea9FZSt :is(
+    ._3Mbhnlk1Go2j8yCdjthzc7,
+    ._24D3LpyHe8-HbiQftVVsna,
+    ._1VNuYHM6BPBOJspC6zPf5r.IbePLaw-vSvhG1GTenYFg,
+    ._3mZ2rKd2RECK4q4ufmsDYX.pHDI1ddoKXceD5KL7W-4z,
+    .edQzwM57P-T5K3eDGkyvZ,
+    .RfMM3QjbVZCURuo5YTHWD
+  ) {
+    background-color: transparent;
+    background-image: none;
+  }
+}

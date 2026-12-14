@@ -1,0 +1,3 @@
+:root {
+  --twb-accent-override: var(--SystemAccentColor, #1a9fff);
+}
