@@ -4,6 +4,8 @@
   "description": "Keeps Steam's design intact and exposes client windows, menus, notifications, and friends panels to a Windows blur compositor.",
   "version": "1.0",
   "github": { "owner": "VibeHurt", "repo_name": "steam-glass" },
+  "header_image": "https://raw.githubusercontent.com/VibeHurt/steam-glass/main/assets/header.png",
+  "splash_image": "https://raw.githubusercontent.com/VibeHurt/steam-glass/main/assets/splash.png",
   "dependencies": ["steam-glass-acrylic"],
   "RootColors": "theme-colors.css",
   "Conditions": {
