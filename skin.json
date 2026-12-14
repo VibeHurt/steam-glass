@@ -1,7 +1,7 @@
 {
   "name": "Steam Glass",
   "author": "VibeHurt",
-  "description": "Keeps Steam's design intact and exposes client windows, menus, notifications, and friends panels to a Windows blur compositor.",
+  "description": "Requires Steam Glass Acrylic for native window transparency and blur. A translucent Millennium theme with customizable accents and improved text readability.",
   "version": "1.0",
   "github": { "owner": "VibeHurt", "repo_name": "steam-glass" },
   "header_image": "https://raw.githubusercontent.com/VibeHurt/steam-glass/main/assets/header.png",

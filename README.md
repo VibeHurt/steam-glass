@@ -1,6 +1,9 @@
 # Steam Glass
 
-**Steam Glass** is a translucent Millennium theme for the Steam desktop client. It gives the Library, Store, and Community a consistent look, with customizable accent colors and text readability options. The optional **Steam Glass Acrylic** plugin adds native blur to supported Steam windows on Windows 11.
+> [!IMPORTANT]
+> **Steam Glass Acrylic is required for the full glass effect.** Without the plugin, native window transparency and blur do not work. Install the full bundle and enable the plugin in Millennium. The CSS styling remains available on its own.
+
+**Steam Glass** is a translucent Millennium theme for the Steam desktop client. It gives the Library, Store, and Community a consistent look, with customizable accent colors and text readability options. Steam Glass supports native Windows Acrylic on Windows 11.
 
 ## Preview
 
@@ -20,7 +23,7 @@ Install Millennium for Steam first. Native Acrylic blur requires Windows 11 with
 | Archive | Contents |
 | --- | --- |
 | `steam-glass-full.zip` | The theme and the Steam Glass Acrylic plugin. Use this for a first installation with native blur. |
-| `steam-glass.zip` | The theme alone. Use this for theme-only updates or to install the theme without native blur. |
+| `steam-glass.zip` | The theme alone. Use this to update the theme when Steam Glass Acrylic is already installed. |
 
 1. Download an archive from **Releases** and close Steam through **Steam → Exit**.
 2. Open the `millennium` folder next to `steam.exe`. For the full bundle, extract the `themes` and `plugins` folders into `millennium`. For the theme-only archive, extract the `steam-glass` folder into `millennium/themes`.
