@@ -16,11 +16,14 @@ body:has(._3Z7VQ1IMk4E3HsHvrkLNgo) > #root > div:first-child,
 ._3Z7VQ1IMk4E3HsHvrkLNgo,
 ._39oUCO1OuizVPwcnnv88no,
 ._3x1HklzyDs4TEjACrRO2tB,
+.jsz9DAW75D8-,
 ._2Dd4T78PcCTUVgOtDGFY5j,
 ._2gSXCB6PbOlMxslr8hm6dm,
+._4jbG0oe2QO4-,
 .u1xD3KJEgksF_J_5TLZzO,
 ._2sNr7PFYcJZWNkEMCDVVPR,
 ._17uEBe5Ri8TMsnfELvs8-N,
+.txLryFC2Jig-,
 ._3FmxxjyWNHU1PrBGnBe6tm._2l416KfEtI4CL0mCUEmOBw,
 .ModalDialogPopup,
 .FullModalOverlay,
@@ -132,7 +135,7 @@ html:has(._3Z7VQ1IMk4E3HsHvrkLNgo) {
 }
 
 /* LibraryHome paints a separate gradient beneath the shelves and cover art. */
-._3Sb2o_mQ30IDRh0C72QUUu {
+:is(._3Sb2o_mQ30IDRh0C72QUUu, .-Jz-lDb1AVM-) {
   background: linear-gradient(to bottom, rgba(38, 44, 53, .10), rgba(38, 44, 53, .18) 160px) !important;
 }
 

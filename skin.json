@@ -2,7 +2,7 @@
   "name": "Steam Glass",
   "author": "VibeHurt",
   "description": "Requires Steam Glass Acrylic for native window transparency and blur. A translucent Millennium theme with customizable accents and improved text readability.",
-  "version": "1.0",
+  "version": "1.0.1",
   "github": { "owner": "VibeHurt", "repo_name": "steam-glass" },
   "header_image": "https://raw.githubusercontent.com/VibeHurt/steam-glass/main/assets/header.png",
   "splash_image": "https://raw.githubusercontent.com/VibeHurt/steam-glass/main/assets/splash.png",

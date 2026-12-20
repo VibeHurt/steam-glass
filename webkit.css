@@ -387,17 +387,31 @@ html.client.DesktopUI body:has(.apphub_sectionTabs) div#footer.compact {
       }
     }
 
-    & :is(.commentthread_entry_quotebox, .commentthread_textarea) {
-      background: var(--twb-web-field);
-      border-color: var(--twb-web-edge);
-    }
-
-    & .commentthread_entry_quotebox .commentthread_textarea {
-      background: transparent;
-      box-shadow: none;
-    }
-
     & .bb_blockquote { border-color: var(--twb-web-edge); }
+  }
+
+  /* One outline per editor, whether Steam uses a wrapper or a bare textarea. */
+  :is(.commentthread_area, .commentthread_entry, .forumtopic_reply_entry, .forumtopic_comments,
+      .blotter_comment_thread, .forum_newtopic_box, .review_page_content) {
+    & :is(.commentthread_entry_quotebox, .commentthread_comment_edit_textarea_ctn,
+        .gray_bevel:has(textarea), textarea.commentthread_textarea, textarea.forumtopic_reply_textarea, textarea.gray_bevel) {
+      box-sizing: border-box;
+      background: var(--twb-web-field);
+      border: 1px solid var(--twb-web-edge);
+      border-radius: var(--twb-panel-radius);
+      box-shadow: none;
+
+      &:focus-within { border-color: var(--twb-community-accent-border, var(--twb-web-edge)); }
+    }
+
+    & :is(.commentthread_entry_quotebox, .commentthread_comment_edit_textarea_ctn, .gray_bevel)
+      :is(textarea, .gray_bevel:has(textarea), .commentthread_entry_quotebox) {
+      display: block;
+      background: transparent !important;
+      border: 0 !important;
+      box-shadow: none !important;
+      margin-bottom: 0;
+    }
   }
 
   /* Clip only the artwork. Keep Steam's lateral fade and its own colour wash. */
@@ -836,30 +850,11 @@ html.client.DesktopUI body:has(.apphub_sectionTabs) div#footer.compact {
     background-color: transparent;
   }
 
-  /* Steam caps screenshots at their native width. Keep the sidebar full-height
-     and centre smaller images without enlarging or cropping them. */
-  #ig_bottom.modal.mediaBody.in_modal .mediaTop.modal.withRightCol:has(> .actualmediactn #ActualMedia.screenshotEnlargeable) {
-    margin-bottom: 0;
-    min-height: 100vh;
-
-    & > .actualmediactn {
-      display: grid;
-      place-items: center;
-      width: 67%;
-      min-height: 100vh;
-    }
-
-    & > .actualmediactn > a {
-      display: block;
-      width: 100%;
-      min-width: 0;
-    }
-
-    & #ActualMedia {
-      display: block;
-      margin-inline: auto;
-      max-height: 100vh;
-      object-fit: contain;
+  /* Keep the cart's individual panels, clear the rectangular page backdrop. */
+  ._68SYvTNlZNs-:has(.cE9cj0nbqpY-) {
+    &, & > .otLXAz3VIiY-, & > .cE9cj0nbqpY- {
+      background: transparent !important;
+      box-shadow: none;
     }
   }
 
@@ -869,22 +864,15 @@ html.client.DesktopUI body:has(.apphub_sectionTabs) div#footer.compact {
   }
 
   #ig_bottom.mediaBody .mediaTop :is(#modalMediaRightScroll, .mediaSidebar) {
-    box-sizing: border-box;
-    padding-inline: 10px;
     background: var(--twb-web-reading);
-    border-inline-start: 1px solid var(--twb-web-edge);
 
     & .commentthread_area { border-color: var(--twb-web-edge); }
 
     & .commentthread_entry {
-      margin-inline-start: 0;
-      padding-inline-start: 50px;
       background: transparent;
     }
 
     & .commentthread_comment:not(.commentthread_deleted_comment, .commentthread_deleted_expanded, .hidden_post) {
-      margin-inline-start: 0;
-      padding: 9px 12px;
       background: var(--twb-web-card);
       box-shadow: inset 0 -1px var(--twb-web-edge);
 
@@ -896,7 +884,6 @@ html.client.DesktopUI body:has(.apphub_sectionTabs) div#footer.compact {
     }
   }
 
-  .review_page_content .commentthread_textarea,
   .apphub_SectionFilter input.appHubsSearchText {
     background-color: var(--twb-web-field);
   }

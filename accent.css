@@ -142,7 +142,7 @@
   }
 
   body.v6.app {
-    & :is(.game_review_summary.positive, .details_block a, .dev_row a, .glance_ctn .more_btn,
+    & :is(.details_block a, .dev_row a, .glance_ctn .more_btn,
         .all_languages, .game_language_options td.checkcol span, .block a.linkbar,
         a.communitylink_achivement_plusmore, .game_page_autocollapse_readmore,
         .sysreq_tab.active, .discselect_tab.active, .game_area_dlc_name, .queue_menu_arrow) {
@@ -419,7 +419,6 @@
     border-color: var(--twb-active-accent);
     box-shadow: inset 0 -2px var(--twb-active-accent);
   }
-  body.v7 #tab_preview_container .game_review_summary.positive { color: var(--twb-community-accent-text); }
 
   /* Activity options are created in a separate popup when the user opens the picker. */
   #blotter_appselect_app.blotter_appselect { background: var(--twb-community-accent-button); }
@@ -525,7 +524,67 @@
     background-color: var(--twb-accent-hover);
   }
 
-  /* The server-rendered cart uses its own page shell and two checkout actions. */
+  /* The store also hosts the cart inside the classic .newmodal shell. */
+  :is(.newmodal, .ModalPosition_Content, .DialogContent):has(
+    .DITnbh5M7po-, .Ph5BwsFNGeI-, .NJNFsZf9YrI-, a[href*="/cart/"], .btn_blue_steamui
+  ) {
+    background: rgba(24, 31, 42, .91) !important;
+    backdrop-filter: blur(18px);
+
+    & :is(.newmodal_content, .DialogContent, .DialogContentTransition, .DialogBody) {
+      background: transparent !important;
+      backdrop-filter: none;
+    }
+
+    & .NJNFsZf9YrI- { background: rgba(12, 18, 26, .42); }
+    & :is(.JyfzQzsaL08-, .TIoqnPCGd54-, .SWPhz00mDeg-) { color: var(--twb-community-reading-accent); }
+  }
+
+  /* The link supplies the edge. Steam paints a second gradient on its child. */
+  :is(.newmodal, .DialogContent, .ModalPosition_Content, .DITnbh5M7po-, .Ph5BwsFNGeI-)
+    :is(.btn_blue_steamui, a[href*="/cart/"], button.DialogButton.Primary):not(.btn_disabled, .Disabled, :disabled, [aria-disabled="true"], .Destructive *) {
+    background: var(--twb-active-accent) !important;
+    color: white !important;
+
+    &:is(:hover, :focus-visible) {
+      background: color-mix(in srgb, var(--twb-active-accent) 82%, #121820) !important;
+    }
+
+    & > span, & > button, & > span > span {
+      background: transparent !important;
+      color: inherit !important;
+    }
+  }
+
+  /* Steam can mount the title strip outside the dialog content. */
+  html body :is(.modal_top_bar, .ModalPosition_TopBar):not(.Destructive, .Destructive *, .BasicUI *, .GamepadMode *) {
+    background: var(--twb-active-accent) !important;
+  }
+
+  /* Steam's native store dialog paints its stripe on the scroll container. */
+  .YAxuZ29pC9k- .u0AMI7eXw6w-::before,
+  dialog:has(.DITnbh5M7po-, .Ph5BwsFNGeI-, a[href*="/cart/"]) > div:first-child::before {
+    background: var(--twb-active-accent) !important;
+  }
+
+  .YAxuZ29pC9k- .u0AMI7eXw6w-:has(.DITnbh5M7po-, .Ph5BwsFNGeI-, a[href*="/cart/"]) {
+    background: rgba(24, 31, 42, .91) !important;
+    backdrop-filter: blur(18px);
+  }
+
+  /* Steam's cart uses full-width primary controls, including in the inline action row. */
+  body:has(.VlQcoF92VJw-, .nfxC9n3FRVE-, img[src*="/images/checkout/computer.png"]) {
+    & :is(.bJV2ai-gAcA-, ._16QRYa6K5mY-, .TVsiH2tTSD8-, .i1XZFikuzME-, .M5uJhJUSHig-) {
+      --color-accent-8: var(--twb-active-accent);
+      --color-accent-10: var(--twb-accent-hover);
+    }
+  }
+
+  body:has(.VlQcoF92VJw-, .nfxC9n3FRVE-, img[src*="/images/checkout/computer.png"])
+    :is(button, a):is(.WPxeXV5lR1E-, [style*="--width:100%"], [style*="--width: 100%"], [href*="checkout.steampowered.com"]):not(:disabled, [aria-disabled="true"], [data-accent-color="dull"], [aria-haspopup]),
+  .DITnbh5M7po- > :last-child:not(:disabled, [aria-disabled="true"]),
+  .DITnbh5M7po- > :last-child > span,
+  :is(.DialogContent, [role="dialog"]) a[href*="/cart/"].DialogButton,
   .WCG-2-OYepA- [role="navigation"] a:is(.iXv7KYShgr4-, [href*="/cart/"]),
   /* Inline checkout and both totals layouts, including builds with renamed classes. */
   :is(
@@ -549,6 +608,10 @@
     }
   }
 
+  .VlQcoF92VJw- .erBUyVew8E8- {
+    background-color: var(--twb-active-accent) !important;
+  }
+
   /* The library glyph is black in the Steam sprite. */
   body:is(.v6, .v7) :is(.home_pagecontent_ctn, .recently_updated_block, .home_page_content) .ds_flag.ds_owned_flag {
     background-color: color-mix(in srgb, var(--twb-active-accent) 55%, white);
@@ -566,7 +629,8 @@
     & .cart_tab_off { color: #d1dae4; }
     & .cart_tab_inactive { color: #f0f4fa; }
     & .cart_tab_inactive:is(:hover, .gpfocus) { color: var(--twb-community-reading-accent); }
-    & .cart_tab_on { background-color: var(--twb-active-accent); color: white; }
+    & .cart_tab_on { background: var(--twb-active-accent); color: white; margin-inline-end: 0; }
+    & .cart_tab_right_on { display: none; }
     & .cart_tab_left_on {
       background: var(--twb-active-accent);
       clip-path: polygon(calc(50% - 9px) 0, calc(50% + 9px) 0, 50% 100%);
@@ -873,7 +937,10 @@
     border-bottom-color: var(--twb-active-accent);
   }
 
-  #mainContents_sharedfiles .browseOption:is(:hover, :focus-within) a,
+  .browseOption:is(:hover, :focus-within) .rightbox_list_option_content a:any-link {
+    color: var(--twb-community-reading-accent) !important;
+  }
+
   #mainContents_sharedfiles :is(.authorSection, .toolsRightSectionHolder) a:any-link:is(:hover, :focus-visible) {
     color: white;
   }
